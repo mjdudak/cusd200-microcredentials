@@ -1,0 +1,3410 @@
+{
+    "dp-stacks": [
+        {
+            "stack": "4CS & SAMR: USING TECHNOLOGY TO SUPPORT LEARNING IN THE CLASSROOM",
+            "stack-id": "dp-stack1"
+        },
+        {
+            "stack": "ACTIVATE THINKING FOR DEEPER LEARNING",
+            "stack-id": "dp-stack2"
+        },
+        {
+            "stack": "ARTIFICIAL INTELLIGENCE",
+            "stack-id": "dp-stack3"
+        },
+        {
+            "stack": "ASSESSMENT LITERACY",
+            "stack-id": "dp-stack4"
+        },
+        {
+            "stack": "AUTHENTIC LEARNING",
+            "stack-id": "dp-stack5"
+        },
+        {
+            "stack": "BEGINNING TO TEACH",
+            "stack-id": "dp-stack6"
+        },
+        {
+            "stack": "BUILDING ON MULTILINGUAL LEARNERS' STRENGTHS AND ASSETS",
+            "stack-id": "dp-stack7"
+        },
+        {
+            "stack": "CAREER AWARENESS",
+            "stack-id": "dp-stack8"
+        },
+        {
+            "stack": "COGNITION: ENHANCING EXECUTIVE FUNCTION",
+            "stack-id": "dp-stack9"
+        },
+        {
+            "stack": "COMPETENCY-BASED LEARNING",
+            "stack-id": "dp-stack10"
+        },
+        {
+            "stack": "COMPUTATIONAL THINKING IN SOCIAL STUDIES",
+            "stack-id": "dp-stack11"
+        },
+        {
+            "stack": "COMPUTATIONAL THINKING: PRACTICES",
+            "stack-id": "dp-stack12"
+        },
+        {
+            "stack": "CULTIVATING LEADERSHIP",
+            "stack-id": "dp-stack13"
+        },
+        {
+            "stack": "DATA LITERACY",
+            "stack-id": "dp-stack14"
+        },
+        {
+            "stack": "DECODING STRATEGIES FOR MULTILINGUAL LEARNERS",
+            "stack-id": "dp-stack15"
+        },
+        {
+            "stack": "DEEPER LEARNING - COMMUNICATING",
+            "stack-id": "dp-stack16"
+        },
+        {
+            "stack": "DEEPER LEARNING - CROSS-CULTURAL INTERACTIONS",
+            "stack-id": "dp-stack17"
+        },
+        {
+            "stack": "DEEPER LEARNING - DIGITAL FLUENCY",
+            "stack-id": "dp-stack18"
+        },
+        {
+            "stack": "DEEPER LEARNING - LEARNING PRACTICES",
+            "stack-id": "dp-stack19"
+        },
+        {
+            "stack": "DEEPER LEARNING - PERSONAL MINDSETS",
+            "stack-id": "dp-stack20"
+        },
+        {
+            "stack": "DEEPER LEARNING - SOCIAL MINDSETS",
+            "stack-id": "dp-stack21"
+        },
+        {
+            "stack": "DESIGN THINKING",
+            "stack-id": "dp-stack22"
+        },
+        {
+            "stack": "DESIGNING AND IMPLEMENTING OUTCOME-BASED EDUCATION",
+            "stack-id": "dp-stack23"
+        },
+        {
+            "stack": "DESIGNING FOR LEARNER VARIABILITY",
+            "stack-id": "dp-stack24"
+        },
+        {
+            "stack": "DESIGNING INCLUSIVE AND ACCESSIBLE LEARNING",
+            "stack-id": "dp-stack25"
+        },
+        {
+            "stack": "DIGITAL FLUENCY",
+            "stack-id": "dp-stack26"
+        },
+        {
+            "stack": "EFFECTIVE COACHING",
+            "stack-id": "dp-stack27"
+        },
+        {
+            "stack": "ENGAGING STAKEHOLDERS IN EFFECTIVE COMMUNICATION",
+            "stack-id": "dp-stack28"
+        },
+        {
+            "stack": "FAMILIES AS PARTNERS IN EDUCATION",
+            "stack-id": "dp-stack29"
+        },
+        {
+            "stack": "FRACTIONS INSTRUCTION",
+            "stack-id": "dp-stack30"
+        },
+        {
+            "stack": "GLOBAL GRADUATES",
+            "stack-id": "dp-stack31"
+        },
+        {
+            "stack": "HYBRID LEARNING",
+            "stack-id": "dp-stack32"
+        },
+        {
+            "stack": "LANGUAGE ACQUISITION BEST PRACTICES",
+            "stack-id": "dp-stack33"
+        },
+        {
+            "stack": "LEADING WITH PURPOSE",
+            "stack-id": "dp-stack34"
+        },
+        {
+            "stack": "LEARNER VARIABILITY",
+            "stack-id": "dp-stack35"
+        },
+        {
+            "stack": "LEARNING THROUGH INQUIRY",
+            "stack-id": "dp-stack36"
+        },
+        {
+            "stack": "LITERACY STRATEGIES FOR DEEPER LEARNING",
+            "stack-id": "dp-stack37"
+        },
+        {
+            "stack": "MEDIA LITERACY",
+            "stack-id": "dp-stack38"
+        },
+        {
+            "stack": "MIND, BRAIN, EDUCATION SCIENCE",
+            "stack-id": "dp-stack39"
+        },
+        {
+            "stack": "MODELS IN INSTRUCTIONAL PRACTICE",
+            "stack-id": "dp-stack40"
+        },
+        {
+            "stack": "MODERN CLASSROOMS",
+            "stack-id": "dp-stack41"
+        },
+        {
+            "stack": "MOTIVATING LEARNERS",
+            "stack-id": "dp-stack42"
+        },
+        {
+            "stack": "PERSONALIZED LEARNING",
+            "stack-id": "dp-stack43"
+        },
+        {
+            "stack": "PERSONALIZED LEARNING - CORE COMPONENTS",
+            "stack-id": "dp-stack44"
+        },
+        {
+            "stack": "PERSONALIZED LEARNING - LEARNING & TEACHING",
+            "stack-id": "dp-stack45"
+        },
+        {
+            "stack": "PERSONALIZED LEARNING - LEARNING & TEACHING ELEMENTS",
+            "stack-id": "dp-stack46"
+        },
+        {
+            "stack": "PERSONALIZED LEARNING - RELATIONSHIPS & ROLES ELEMENTS",
+            "stack-id": "dp-stack47"
+        },
+        {
+            "stack": "REFUGEE EDUCATORS",
+            "stack-id": "dp-stack48"
+        },
+        {
+            "stack": "REVEAL THINKING FOR DEEPER LEARNING",
+            "stack-id": "dp-stack49"
+        },
+        {
+            "stack": "SCHOOL-BASED MENTAL HEALTH RESPONSE",
+            "stack-id": "dp-stack50"
+        },
+        {
+            "stack": "SUPPORT THINKING FOR DEEPER LEARNING",
+            "stack-id": "dp-stack51"
+        },
+        {
+            "stack": "SUPPORTING ENGLISH LEARNERS: CONSTRUCTIVE CONVERSATIONS",
+            "stack-id": "dp-stack52"
+        },
+        {
+            "stack": "SUPPORTING ENGLISH LEARNERS: LANGUAGE FUNDAMENTALS",
+            "stack-id": "dp-stack53"
+        },
+        {
+            "stack": "SUPPORTING ENGLISH LEARNERS: MATHEMATICAL LANGUAGE ROUTINES",
+            "stack-id": "dp-stack54"
+        },
+        {
+            "stack": "TEACHER PROTOCOLS",
+            "stack-id": "dp-stack55"
+        },
+        {
+            "stack": "TEACHING STUDENTS WITH DISABILITIES",
+            "stack-id": "dp-stack56"
+        },
+        {
+            "stack": "TECHNOLOGY COACHING",
+            "stack-id": "dp-stack57"
+        },
+        {
+            "stack": "USING DATA TO INFORM SCHOOL-BASED DECISIONS",
+            "stack-id": "dp-stack58"
+        },
+        {
+            "stack": "USING GOAL SETTING TO BUILD LEARNER AGENCY",
+            "stack-id": "dp-stack59"
+        }
+    ],
+    "dp-badges": [
+        {
+            "stack": "4CS & SAMR: USING TECHNOLOGY TO SUPPORT LEARNING IN THE CLASSROOM",
+            "badge": "Using Digital Tools to Enhance Students’ Collaboration Skills",
+            "url": "https://microcredentials.digitalpromise.org/explore/using-digital-tools-to-enhance-students-collabor-2",
+            "student-work": "Yes",
+            "uid": "dp1",
+            "stack-id": "dp-stack1"
+        },
+        {
+            "stack": "4CS & SAMR: USING TECHNOLOGY TO SUPPORT LEARNING IN THE CLASSROOM",
+            "badge": "Using Digital Tools to Enhance Students’ Communication Skills",
+            "url": "https://microcredentials.digitalpromise.org/explore/using-digital-tools-to-enhance-students-communic-2",
+            "student-work": "Yes",
+            "uid": "dp2",
+            "stack-id": "dp-stack1"
+        },
+        {
+            "stack": "4CS & SAMR: USING TECHNOLOGY TO SUPPORT LEARNING IN THE CLASSROOM",
+            "badge": "Using Digital Tools to Enhance Students’ Creativity",
+            "url": "https://microcredentials.digitalpromise.org/explore/using-digital-tools-to-enhance-students-creativi-2",
+            "student-work": "Yes",
+            "uid": "dp3",
+            "stack-id": "dp-stack1"
+        },
+        {
+            "stack": "4CS & SAMR: USING TECHNOLOGY TO SUPPORT LEARNING IN THE CLASSROOM",
+            "badge": "Using Digital Tools to Enhance Students’ Critical Thinking Skills",
+            "url": "https://microcredentials.digitalpromise.org/explore/using-digital-tools-to-enhance-students-critical-2",
+            "student-work": "Yes",
+            "uid": "dp4",
+            "stack-id": "dp-stack1"
+        },
+        {
+            "stack": "4CS & SAMR: USING TECHNOLOGY TO SUPPORT LEARNING IN THE CLASSROOM",
+            "badge": "SAMR – Effective Use of Technology at the Augmentation Level",
+            "url": "https://microcredentials.digitalpromise.org/explore/samr-effective-use-of-technology-at-the-augmenta-2",
+            "student-work": "No",
+            "uid": "dp5",
+            "stack-id": "dp-stack1"
+        },
+        {
+            "stack": "4CS & SAMR: USING TECHNOLOGY TO SUPPORT LEARNING IN THE CLASSROOM",
+            "badge": "SAMR – Effective Use of Technology at the Modification Level",
+            "url": "https://microcredentials.digitalpromise.org/explore/samr-effective-use-of-technology-at-the-modifica-2",
+            "student-work": "No",
+            "uid": "dp6",
+            "stack-id": "dp-stack1"
+        },
+        {
+            "stack": "4CS & SAMR: USING TECHNOLOGY TO SUPPORT LEARNING IN THE CLASSROOM",
+            "badge": "SAMR – Effective Use of Technology at the Redefinition Level",
+            "url": "https://microcredentials.digitalpromise.org/explore/samr-effective-use-of-technology-at-the-redefiniti",
+            "student-work": "No",
+            "uid": "dp7",
+            "stack-id": "dp-stack1"
+        },
+        {
+            "stack": "4CS & SAMR: USING TECHNOLOGY TO SUPPORT LEARNING IN THE CLASSROOM",
+            "badge": "SAMR – Effective Use of Technology at the Substitution Level",
+            "url": "https://microcredentials.digitalpromise.org/explore/samr-effective-use-of-technology-at-the-substitu-2",
+            "student-work": "No",
+            "uid": "dp8",
+            "stack-id": "dp-stack1"
+        },
+        {
+            "stack": "ACTIVATE THINKING FOR DEEPER LEARNING",
+            "badge": "Asking Questions for Deeper Learning from Text",
+            "url": "https://microcredentials.digitalpromise.org/explore/asking-questions-for-deeper-learning-from-text",
+            "student-work": "Yes",
+            "uid": "dp9",
+            "stack-id": "dp-stack2"
+        },
+        {
+            "stack": "ACTIVATE THINKING FOR DEEPER LEARNING",
+            "badge": "Facilitating Collaborative Discussion",
+            "url": "https://microcredentials.digitalpromise.org/explore/facilitating-collaborative-discussion",
+            "student-work": "Yes",
+            "uid": "dp10",
+            "stack-id": "dp-stack2"
+        },
+        {
+            "stack": "ARTIFICIAL INTELLIGENCE",
+            "badge": "AI@School: Effective and Responsible AI Integration",
+            "url": "https://microcredentials.digitalpromise.org/explore/aischool-effective-and-responsible-ai-integration",
+            "student-work": "No",
+            "uid": "dp11",
+            "stack-id": "dp-stack3"
+        },
+        {
+            "stack": "ASSESSMENT LITERACY",
+            "badge": "Design a Performance-based Assessment to Evidence Students’ Conceptual Understanding",
+            "url": "https://microcredentials.digitalpromise.org/explore/design-a-performance-based-assessment-to-evidence",
+            "student-work": "Yes",
+            "uid": "dp12",
+            "stack-id": "dp-stack4"
+        },
+        {
+            "stack": "ASSESSMENT LITERACY",
+            "badge": "Design an Analytic Rubric for Formative Assessment in Collaboration with Students",
+            "url": "https://microcredentials.digitalpromise.org/explore/design-an-analytic-rubric-for-formative-assessme-3",
+            "student-work": "Yes",
+            "uid": "dp13",
+            "stack-id": "dp-stack4"
+        },
+        {
+            "stack": "ASSESSMENT LITERACY",
+            "badge": "Design an Assessment Task that Evidences Transversal Skills",
+            "url": "https://microcredentials.digitalpromise.org/explore/design-an-assessment-task-that-evidences-transvers",
+            "student-work": "Yes",
+            "uid": "dp14",
+            "stack-id": "dp-stack4"
+        },
+        {
+            "stack": "ASSESSMENT LITERACY",
+            "badge": "Design an Authentic Assessment Task",
+            "url": "https://microcredentials.digitalpromise.org/explore/design-an-authentic-assessment-task",
+            "student-work": "Yes",
+            "uid": "dp15",
+            "stack-id": "dp-stack4"
+        },
+        {
+            "stack": "ASSESSMENT LITERACY",
+            "badge": "Evaluating Reliability and Validity in Assessments",
+            "url": "https://microcredentials.digitalpromise.org/explore/evaluating-reliability-and-validity-in-assessments",
+            "student-work": "No",
+            "uid": "dp16",
+            "stack-id": "dp-stack4"
+        },
+        {
+            "stack": "ASSESSMENT LITERACY",
+            "badge": "Teach Students to Monitor Their Own Learning",
+            "url": "https://microcredentials.digitalpromise.org/explore/teach-students-to-monitor-their-own-learning-2",
+            "student-work": "Yes",
+            "uid": "dp17",
+            "stack-id": "dp-stack4"
+        },
+        {
+            "stack": "ASSESSMENT LITERACY",
+            "badge": "Using Data to Inform Instructional Changes",
+            "url": "https://microcredentials.digitalpromise.org/explore/using-data-to-inform-instructional-changes",
+            "student-work": "Yes",
+            "uid": "dp18",
+            "stack-id": "dp-stack4"
+        },
+        {
+            "stack": "ASSESSMENT LITERACY",
+            "badge": "Using Multiple Sources of Data to Evidence Student Proficiency",
+            "url": "https://microcredentials.digitalpromise.org/explore/using-multiple-sources-of-data-to-evidence-student",
+            "student-work": "No",
+            "uid": "dp19",
+            "stack-id": "dp-stack4"
+        },
+        {
+            "stack": "ASSESSMENT LITERACY",
+            "badge": "Using Peer Assessment to Inform Learning",
+            "url": "https://microcredentials.digitalpromise.org/explore/using-peer-assessment-to-inform-learning",
+            "student-work": "Yes",
+            "uid": "dp20",
+            "stack-id": "dp-stack4"
+        },
+        {
+            "stack": "ASSESSMENT LITERACY",
+            "badge": "Using Self-Assessment to Inform Learning",
+            "url": "https://microcredentials.digitalpromise.org/explore/using-self-assessment-to-inform-learning",
+            "student-work": "Yes",
+            "uid": "dp21",
+            "stack-id": "dp-stack4"
+        },
+        {
+            "stack": "AUTHENTIC LEARNING",
+            "badge": "Design Real-World Learning Experiences",
+            "url": "https://microcredentials.digitalpromise.org/explore/design-real-world-learning-experiences-2",
+            "student-work": "Yes",
+            "uid": "dp22",
+            "stack-id": "dp-stack5"
+        },
+        {
+            "stack": "AUTHENTIC LEARNING",
+            "badge": "Promote Anytime/Anywhere Learning",
+            "url": "https://microcredentials.digitalpromise.org/explore/promote-anytimeanywhere-learning",
+            "student-work": "Yes",
+            "uid": "dp23",
+            "stack-id": "dp-stack5"
+        },
+        {
+            "stack": "AUTHENTIC LEARNING",
+            "badge": "Spark Collaboration",
+            "url": "https://microcredentials.digitalpromise.org/explore/spark-collaboration",
+            "student-work": "Yes",
+            "uid": "dp24",
+            "stack-id": "dp-stack5"
+        },
+        {
+            "stack": "BEGINNING TO TEACH",
+            "badge": "Collaboration",
+            "url": "https://microcredentials.digitalpromise.org/explore/collaboration-3",
+            "student-work": "No",
+            "uid": "dp25",
+            "stack-id": "dp-stack6"
+        },
+        {
+            "stack": "BEGINNING TO TEACH",
+            "badge": "Effective Classroom Leadership",
+            "url": "https://microcredentials.digitalpromise.org/explore/effective-classroom-leadership",
+            "student-work": "Yes",
+            "uid": "dp26",
+            "stack-id": "dp-stack6"
+        },
+        {
+            "stack": "BEGINNING TO TEACH",
+            "badge": "Formative Assessments",
+            "url": "https://microcredentials.digitalpromise.org/explore/formative-assessments-2",
+            "student-work": "Yes",
+            "uid": "dp27",
+            "stack-id": "dp-stack6"
+        },
+        {
+            "stack": "BEGINNING TO TEACH",
+            "badge": "Learner Engagement",
+            "url": "https://microcredentials.digitalpromise.org/explore/learner-engagement-5",
+            "student-work": "Yes",
+            "uid": "dp28",
+            "stack-id": "dp-stack6"
+        },
+        {
+            "stack": "BEGINNING TO TEACH",
+            "badge": "Lesson Design",
+            "url": "https://microcredentials.digitalpromise.org/explore/lesson-design-2",
+            "student-work": "Yes",
+            "uid": "dp29",
+            "stack-id": "dp-stack6"
+        },
+        {
+            "stack": "BUILDING ON MULTILINGUAL LEARNERS' STRENGTHS AND ASSETS",
+            "badge": "Engaging Multilingual Learners to Increase Understanding of Content",
+            "url": "https://microcredentials.digitalpromise.org/explore/engaging-multilingual-learners-to-increase-under-4",
+            "student-work": "No",
+            "uid": "dp30",
+            "stack-id": "dp-stack7"
+        },
+        {
+            "stack": "BUILDING ON MULTILINGUAL LEARNERS' STRENGTHS AND ASSETS",
+            "badge": "Integrating Multilingual Learners' Experiences, Cultures, and Languages",
+            "url": "https://microcredentials.digitalpromise.org/explore/integrating-multilingual-learners-experiences-cu-3",
+            "student-work": "No",
+            "uid": "dp31",
+            "stack-id": "dp-stack7"
+        },
+        {
+            "stack": "BUILDING ON MULTILINGUAL LEARNERS' STRENGTHS AND ASSETS",
+            "badge": "Reflecting on a Lesson Engaging Multilingual Learners to Increase Understanding of Content",
+            "url": "https://microcredentials.digitalpromise.org/explore/reflecting-on-a-lesson-engaging-multilingual-learn",
+            "student-work": "Yes",
+            "uid": "dp32",
+            "stack-id": "dp-stack7"
+        },
+        {
+            "stack": "BUILDING ON MULTILINGUAL LEARNERS' STRENGTHS AND ASSETS",
+            "badge": "Reflecting on a Lesson Integrating Multilingual Learners' Experiences, Cultures, & Languages",
+            "url": "https://microcredentials.digitalpromise.org/explore/reflecting-on-a-lesson-integrating-multilingual-le",
+            "student-work": "Yes",
+            "uid": "dp33",
+            "stack-id": "dp-stack7"
+        },
+        {
+            "stack": "CAREER AWARENESS",
+            "badge": "Advising for Digitally Enabled Careers",
+            "url": "https://microcredentials.digitalpromise.org/explore/advising-for-digitally-enabled-careers",
+            "student-work": "No",
+            "uid": "dp34",
+            "stack-id": "dp-stack8"
+        },
+        {
+            "stack": "COGNITION: ENHANCING EXECUTIVE FUNCTION",
+            "badge": "Defining Executive Function Skills",
+            "url": "https://microcredentials.digitalpromise.org/explore/defining-executive-function-skills",
+            "student-work": "No",
+            "uid": "dp35",
+            "stack-id": "dp-stack9"
+        },
+        {
+            "stack": "COGNITION: ENHANCING EXECUTIVE FUNCTION",
+            "badge": "Enhancing Executive Function: Attention & Self-monitoring",
+            "url": "https://microcredentials.digitalpromise.org/explore/enhancing-executive-function-attention-self-monito",
+            "student-work": "Yes",
+            "uid": "dp36",
+            "stack-id": "dp-stack9"
+        },
+        {
+            "stack": "COGNITION: ENHANCING EXECUTIVE FUNCTION",
+            "badge": "Enhancing Executive Function: Impulse Control",
+            "url": "https://microcredentials.digitalpromise.org/explore/enhancing-executive-function-impulse-control",
+            "student-work": "Yes",
+            "uid": "dp37",
+            "stack-id": "dp-stack9"
+        },
+        {
+            "stack": "COGNITION: ENHANCING EXECUTIVE FUNCTION",
+            "badge": "Enhancing Executive Function: Mental Flexibility",
+            "url": "https://microcredentials.digitalpromise.org/explore/enhancing-executive-function-mental-flexibility",
+            "student-work": "Yes",
+            "uid": "dp38",
+            "stack-id": "dp-stack9"
+        },
+        {
+            "stack": "COGNITION: ENHANCING EXECUTIVE FUNCTION",
+            "badge": "Enhancing Executive Function: Organization",
+            "url": "https://microcredentials.digitalpromise.org/explore/enhancing-executive-function-organization-2",
+            "student-work": "Yes",
+            "uid": "dp39",
+            "stack-id": "dp-stack9"
+        },
+        {
+            "stack": "COGNITION: ENHANCING EXECUTIVE FUNCTION",
+            "badge": "Enhancing Executive Function: Planning & Time Management",
+            "url": "https://microcredentials.digitalpromise.org/explore/enhancing-executive-function-planning-time-managem",
+            "student-work": "Yes",
+            "uid": "dp40",
+            "stack-id": "dp-stack9"
+        },
+        {
+            "stack": "COGNITION: ENHANCING EXECUTIVE FUNCTION",
+            "badge": "Enhancing Executive Function: Working Memory",
+            "url": "https://microcredentials.digitalpromise.org/explore/enhancing-executive-function-working-memory-2",
+            "student-work": "Yes",
+            "uid": "dp41",
+            "stack-id": "dp-stack9"
+        },
+        {
+            "stack": "COMPETENCY-BASED LEARNING",
+            "badge": "Design Performance-Based Assessments",
+            "url": "https://microcredentials.digitalpromise.org/explore/design-performance-based-assessments",
+            "student-work": "Yes",
+            "uid": "dp42",
+            "stack-id": "dp-stack10"
+        },
+        {
+            "stack": "COMPETENCY-BASED LEARNING",
+            "badge": "Plan with a Competency-Based Approach",
+            "url": "https://microcredentials.digitalpromise.org/explore/plan-with-a-competency-based-approach-2",
+            "student-work": "Yes",
+            "uid": "dp43",
+            "stack-id": "dp-stack10"
+        },
+        {
+            "stack": "COMPETENCY-BASED LEARNING",
+            "badge": "Use Assessment as a Tool for Learning",
+            "url": "https://microcredentials.digitalpromise.org/explore/use-assessment-as-a-tool-for-learning",
+            "student-work": "Yes",
+            "uid": "dp44",
+            "stack-id": "dp-stack10"
+        },
+        {
+            "stack": "COMPUTATIONAL THINKING IN SOCIAL STUDIES",
+            "badge": "Creating Models and Representations in Social Studies",
+            "url": "https://microcredentials.digitalpromise.org/explore/creating-models-and-representations-in-social-stud",
+            "student-work": "Yes",
+            "uid": "dp45",
+            "stack-id": "dp-stack11"
+        },
+        {
+            "stack": "COMPUTATIONAL THINKING IN SOCIAL STUDIES",
+            "badge": "Data Practices for Social Studies Inquiry",
+            "url": "https://microcredentials.digitalpromise.org/explore/data-practices-for-social-studies-inquiry",
+            "student-work": "Yes",
+            "uid": "dp46",
+            "stack-id": "dp-stack11"
+        },
+        {
+            "stack": "COMPUTATIONAL THINKING IN SOCIAL STUDIES",
+            "badge": "Understanding Computing’s Impact on Society",
+            "url": "https://microcredentials.digitalpromise.org/explore/understanding-computings-impact-on-society",
+            "student-work": "Yes",
+            "uid": "dp47",
+            "stack-id": "dp-stack11"
+        },
+        {
+            "stack": "COMPUTATIONAL THINKING: PRACTICES",
+            "badge": "Analyzing and Communicating with Data",
+            "url": "https://microcredentials.digitalpromise.org/explore/analyzing-and-communicating-with-data",
+            "student-work": "Yes",
+            "uid": "dp48",
+            "stack-id": "dp-stack12"
+        },
+        {
+            "stack": "COMPUTATIONAL THINKING: PRACTICES",
+            "badge": "Collecting and Structuring Data",
+            "url": "https://microcredentials.digitalpromise.org/explore/collecting-and-structuring-data",
+            "student-work": "Yes",
+            "uid": "dp49",
+            "stack-id": "dp-stack12"
+        },
+        {
+            "stack": "COMPUTATIONAL THINKING: PRACTICES",
+            "badge": "Creating Algorithms",
+            "url": "https://microcredentials.digitalpromise.org/explore/creating-algorithms-2",
+            "student-work": "Yes",
+            "uid": "dp50",
+            "stack-id": "dp-stack12"
+        },
+        {
+            "stack": "COMPUTATIONAL THINKING: PRACTICES",
+            "badge": "Creating Computational Models",
+            "url": "https://microcredentials.digitalpromise.org/explore/creating-computational-models-2",
+            "student-work": "Yes",
+            "uid": "dp51",
+            "stack-id": "dp-stack12"
+        },
+        {
+            "stack": "COMPUTATIONAL THINKING: PRACTICES",
+            "badge": "Understanding Systems",
+            "url": "https://microcredentials.digitalpromise.org/explore/understanding-systems",
+            "student-work": "Yes",
+            "uid": "dp52",
+            "stack-id": "dp-stack12"
+        },
+        {
+            "stack": "CULTIVATING LEADERSHIP",
+            "badge": "Content Planning Conferences",
+            "url": "https://microcredentials.digitalpromise.org/explore/content-planning-conferences",
+            "student-work": "No",
+            "uid": "dp53",
+            "stack-id": "dp-stack13"
+        },
+        {
+            "stack": "CULTIVATING LEADERSHIP",
+            "badge": "Growth Mindset for Instructional Leaders",
+            "url": "https://microcredentials.digitalpromise.org/explore/growth-mindset-for-instructional-leaders",
+            "student-work": "Yes",
+            "uid": "dp54",
+            "stack-id": "dp-stack13"
+        },
+        {
+            "stack": "DATA LITERACY",
+            "badge": "Aligning Assessments and Standards",
+            "url": "https://microcredentials.digitalpromise.org/explore/aligning-assessments-and-standards",
+            "student-work": "No",
+            "uid": "dp55",
+            "stack-id": "dp-stack14"
+        },
+        {
+            "stack": "DATA LITERACY",
+            "badge": "Analyzing Student Misconceptions",
+            "url": "https://microcredentials.digitalpromise.org/explore/analyzing-student-misconceptions",
+            "student-work": "No",
+            "uid": "dp56",
+            "stack-id": "dp-stack14"
+        },
+        {
+            "stack": "DATA LITERACY",
+            "badge": "Create Data-Driven Teaching Groups",
+            "url": "https://microcredentials.digitalpromise.org/explore/create-data-driven-teaching-groups-2",
+            "student-work": "No",
+            "uid": "dp57",
+            "stack-id": "dp-stack14"
+        },
+        {
+            "stack": "DATA LITERACY",
+            "badge": "Criterion vs. Norm-Referenced Assessments",
+            "url": "https://microcredentials.digitalpromise.org/explore/criterion-vs-norm-referenced-assessments",
+            "student-work": "No",
+            "uid": "dp58",
+            "stack-id": "dp-stack14"
+        },
+        {
+            "stack": "DATA LITERACY",
+            "badge": "Data Disaggregation for Data-Driven Decisions",
+            "url": "https://microcredentials.digitalpromise.org/explore/data-disaggregation-for-data-driven-decisions",
+            "student-work": "No",
+            "uid": "dp59",
+            "stack-id": "dp-stack14"
+        },
+        {
+            "stack": "DATA LITERACY",
+            "badge": "Design & Evaluate Multiple-Choice Items",
+            "url": "https://microcredentials.digitalpromise.org/explore/design-evaluate-multiple-choice-items",
+            "student-work": "No",
+            "uid": "dp60",
+            "stack-id": "dp-stack14"
+        },
+        {
+            "stack": "DATA LITERACY",
+            "badge": "Fundamental Spreadsheet Skills",
+            "url": "https://microcredentials.digitalpromise.org/explore/fundamental-spreadsheet-skills",
+            "student-work": "No",
+            "uid": "dp61",
+            "stack-id": "dp-stack14"
+        },
+        {
+            "stack": "DATA LITERACY",
+            "badge": "Student Goal Setting",
+            "url": "https://microcredentials.digitalpromise.org/explore/student-goal-setting",
+            "student-work": "No",
+            "uid": "dp62",
+            "stack-id": "dp-stack14"
+        },
+        {
+            "stack": "DATA LITERACY",
+            "badge": "Understanding Types of Data",
+            "url": "https://microcredentials.digitalpromise.org/explore/understanding-types-of-data",
+            "student-work": "No",
+            "uid": "dp63",
+            "stack-id": "dp-stack14"
+        },
+        {
+            "stack": "DATA LITERACY",
+            "badge": "Using Data to Communicate with Families",
+            "url": "https://microcredentials.digitalpromise.org/explore/using-data-to-communicate-with-families",
+            "student-work": "No",
+            "uid": "dp64",
+            "stack-id": "dp-stack14"
+        },
+        {
+            "stack": "DECODING STRATEGIES FOR MULTILINGUAL LEARNERS",
+            "badge": "Planning a Text-Based Vocabulary Lesson for Multilingual Learners Using Direct Instruction",
+            "url": "https://microcredentials.digitalpromise.org/explore/planning-a-text-based-vocabulary-lesson-for-mult-5",
+            "student-work": "No",
+            "uid": "dp65",
+            "stack-id": "dp-stack15"
+        },
+        {
+            "stack": "DECODING STRATEGIES FOR MULTILINGUAL LEARNERS",
+            "badge": "Planning Continuous Blending with Multilingual Students",
+            "url": "https://microcredentials.digitalpromise.org/explore/planning-continuous-blending-with-multilingual-s-3",
+            "student-work": "No",
+            "uid": "dp66",
+            "stack-id": "dp-stack15"
+        },
+        {
+            "stack": "DECODING STRATEGIES FOR MULTILINGUAL LEARNERS",
+            "badge": "Planning Phoneme Segmentation with Multilingual Students",
+            "url": "https://microcredentials.digitalpromise.org/explore/planning-phoneme-segmentation-with-multilingual--2",
+            "student-work": "No",
+            "uid": "dp67",
+            "stack-id": "dp-stack15"
+        },
+        {
+            "stack": "DECODING STRATEGIES FOR MULTILINGUAL LEARNERS",
+            "badge": "Strengthening Vocabulary Through Cognates",
+            "url": "https://microcredentials.digitalpromise.org/explore/strengthening-vocabulary-through-cognates-4",
+            "student-work": "No",
+            "uid": "dp68",
+            "stack-id": "dp-stack15"
+        },
+        {
+            "stack": "DECODING STRATEGIES FOR MULTILINGUAL LEARNERS",
+            "badge": "Language Frames:  Supporting Oral and Written Language for Multilingual Learners",
+            "url": "https://microcredentials.digitalpromise.org/explore/language-frames-supporting-oral-and-written-lang-4",
+            "student-work": "No",
+            "uid": "dp69",
+            "stack-id": "dp-stack15"
+        },
+        {
+            "stack": "DEEPER LEARNING - COMMUNICATING",
+            "badge": "Active Listening",
+            "url": "https://microcredentials.digitalpromise.org/explore/active-listening",
+            "student-work": "Yes",
+            "uid": "dp70",
+            "stack-id": "dp-stack16"
+        },
+        {
+            "stack": "DEEPER LEARNING - COMMUNICATING",
+            "badge": "Clear Writing & Thinking",
+            "url": "https://microcredentials.digitalpromise.org/explore/clear-writing-thinking",
+            "student-work": "Yes",
+            "uid": "dp71",
+            "stack-id": "dp-stack16"
+        },
+        {
+            "stack": "DEEPER LEARNING - COMMUNICATING",
+            "badge": "Persuasive Presenting",
+            "url": "https://microcredentials.digitalpromise.org/explore/persuasive-presenting",
+            "student-work": "Yes",
+            "uid": "dp72",
+            "stack-id": "dp-stack16"
+        },
+        {
+            "stack": "DEEPER LEARNING - CROSS-CULTURAL INTERACTIONS",
+            "badge": "Supporting Student Global Cultural Competence",
+            "url": "https://microcredentials.digitalpromise.org/explore/supporting-student-global-cultural-competence",
+            "student-work": "Yes",
+            "uid": "dp73",
+            "stack-id": "dp-stack17"
+        },
+        {
+            "stack": "DEEPER LEARNING - CROSS-CULTURAL INTERACTIONS",
+            "badge": "Practicing Open-mindedness",
+            "url": "https://microcredentials.digitalpromise.org/explore/practicing-open-mindedness",
+            "student-work": "Yes",
+            "uid": "dp74",
+            "stack-id": "dp-stack17"
+        },
+        {
+            "stack": "DEEPER LEARNING - DIGITAL FLUENCY",
+            "badge": "Analyzing Media Impacts",
+            "url": "https://microcredentials.digitalpromise.org/explore/analyzing-media-impacts",
+            "student-work": "Yes",
+            "uid": "dp75",
+            "stack-id": "dp-stack18"
+        },
+        {
+            "stack": "DEEPER LEARNING - DIGITAL FLUENCY",
+            "badge": "Evaluating Online Info",
+            "url": "https://microcredentials.digitalpromise.org/explore/evaluating-online-info",
+            "student-work": "Yes",
+            "uid": "dp76",
+            "stack-id": "dp-stack18"
+        },
+        {
+            "stack": "DEEPER LEARNING - LEARNING PRACTICES",
+            "badge": "Crafting Driving Questions",
+            "url": "https://microcredentials.digitalpromise.org/explore/crafting-driving-questions",
+            "student-work": "Yes",
+            "uid": "dp77",
+            "stack-id": "dp-stack19"
+        },
+        {
+            "stack": "DEEPER LEARNING - LEARNING PRACTICES",
+            "badge": "Designing Effective Solutions",
+            "url": "https://microcredentials.digitalpromise.org/explore/designing-effective-solutions",
+            "student-work": "Yes",
+            "uid": "dp78",
+            "stack-id": "dp-stack19"
+        },
+        {
+            "stack": "DEEPER LEARNING - LEARNING PRACTICES",
+            "badge": "Evidence-backed Positions",
+            "url": "https://microcredentials.digitalpromise.org/explore/evidence-backed-positions",
+            "student-work": "Yes",
+            "uid": "dp79",
+            "stack-id": "dp-stack19"
+        },
+        {
+            "stack": "DEEPER LEARNING - LEARNING PRACTICES",
+            "badge": "Expressing Personal Perspectives",
+            "url": "https://microcredentials.digitalpromise.org/explore/expressing-personal-perspectives",
+            "student-work": "Yes",
+            "uid": "dp80",
+            "stack-id": "dp-stack19"
+        },
+        {
+            "stack": "DEEPER LEARNING - LEARNING PRACTICES",
+            "badge": "Seeking Well-being",
+            "url": "https://microcredentials.digitalpromise.org/explore/seeking-well-being",
+            "student-work": "Yes",
+            "uid": "dp81",
+            "stack-id": "dp-stack19"
+        },
+        {
+            "stack": "DEEPER LEARNING - PERSONAL MINDSETS",
+            "badge": "Growth Mindset",
+            "url": "https://microcredentials.digitalpromise.org/explore/growth-mindset",
+            "student-work": "Yes",
+            "uid": "dp82",
+            "stack-id": "dp-stack20"
+        },
+        {
+            "stack": "DEEPER LEARNING - PERSONAL MINDSETS",
+            "badge": "Mindfulness",
+            "url": "https://microcredentials.digitalpromise.org/explore/mindfulness",
+            "student-work": "Yes",
+            "uid": "dp83",
+            "stack-id": "dp-stack20"
+        },
+        {
+            "stack": "DEEPER LEARNING - PERSONAL MINDSETS",
+            "badge": "Personal Purpose",
+            "url": "https://microcredentials.digitalpromise.org/explore/personal-purpose",
+            "student-work": "Yes",
+            "uid": "dp84",
+            "stack-id": "dp-stack20"
+        },
+        {
+            "stack": "DEEPER LEARNING - SOCIAL MINDSETS",
+            "badge": "Belonging & Caring",
+            "url": "https://microcredentials.digitalpromise.org/explore/belonging-caring",
+            "student-work": "Yes",
+            "uid": "dp85",
+            "stack-id": "dp-stack21"
+        },
+        {
+            "stack": "DEEPER LEARNING - SOCIAL MINDSETS",
+            "badge": "Ethical Behavior",
+            "url": "https://microcredentials.digitalpromise.org/explore/ethical-behavior",
+            "student-work": "Yes",
+            "uid": "dp86",
+            "stack-id": "dp-stack21"
+        },
+        {
+            "stack": "DEEPER LEARNING - SOCIAL MINDSETS",
+            "badge": "Getting Help & Support",
+            "url": "https://microcredentials.digitalpromise.org/explore/getting-help-support",
+            "student-work": "Yes",
+            "uid": "dp87",
+            "stack-id": "dp-stack21"
+        },
+        {
+            "stack": "DESIGN THINKING",
+            "badge": "Assessment, Evaluation, and the Feedback of Design Thinking and Creativity",
+            "url": "https://microcredentials.digitalpromise.org/explore/assessment-evaluation-and-the-feedback-of-design-t",
+            "student-work": "No",
+            "uid": "dp88",
+            "stack-id": "dp-stack22"
+        },
+        {
+            "stack": "DESIGN THINKING",
+            "badge": "Creativity in the Classroom",
+            "url": "https://microcredentials.digitalpromise.org/explore/creativity-in-the-classroom",
+            "student-work": "No",
+            "uid": "dp89",
+            "stack-id": "dp-stack22"
+        },
+        {
+            "stack": "DESIGN THINKING",
+            "badge": "The Design Thinking Process",
+            "url": "https://microcredentials.digitalpromise.org/explore/the-design-thinking-process",
+            "student-work": "No",
+            "uid": "dp90",
+            "stack-id": "dp-stack22"
+        },
+        {
+            "stack": "DESIGNING AND IMPLEMENTING OUTCOME-BASED EDUCATION",
+            "badge": "Constructive Alignment Principle Application for Learning Units",
+            "url": "https://microcredentials.digitalpromise.org/explore/constructive-alignment-principle-application-for-l",
+            "student-work": "No",
+            "uid": "dp91",
+            "stack-id": "dp-stack23"
+        },
+        {
+            "stack": "DESIGNING AND IMPLEMENTING OUTCOME-BASED EDUCATION",
+            "badge": "Giving Formative Feedback for Competency Development",
+            "url": "https://microcredentials.digitalpromise.org/explore/giving-formative-feedback-for-competency-developme",
+            "student-work": "Yes",
+            "uid": "dp92",
+            "stack-id": "dp-stack23"
+        },
+        {
+            "stack": "DESIGNING AND IMPLEMENTING OUTCOME-BASED EDUCATION",
+            "badge": "Identifying Stakeholder Needs to Design Program Learning Outcomes (PLOs)",
+            "url": "https://microcredentials.digitalpromise.org/explore/identifying-stakeholder-needs-to-design-program-le",
+            "student-work": "No",
+            "uid": "dp93",
+            "stack-id": "dp-stack23"
+        },
+        {
+            "stack": "DESIGNING AND IMPLEMENTING OUTCOME-BASED EDUCATION",
+            "badge": "Redesign an Existing Course with a Competency-based Focus",
+            "url": "https://microcredentials.digitalpromise.org/explore/redesign-an-existing-course-with-a-competency-base",
+            "student-work": "No",
+            "uid": "dp94",
+            "stack-id": "dp-stack23"
+        },
+        {
+            "stack": "DESIGNING AND IMPLEMENTING OUTCOME-BASED EDUCATION",
+            "badge": "Using Formative Assessment Strategies to Facilitate Student Learning",
+            "url": "https://microcredentials.digitalpromise.org/explore/using-formative-assessment-strategies-to-facilitat",
+            "student-work": "Yes",
+            "uid": "dp95",
+            "stack-id": "dp-stack23"
+        },
+        {
+            "stack": "DESIGNING FOR LEARNER VARIABILITY",
+            "badge": "Applying Learner Variability to Coaching Practices - VILS",
+            "url": "https://microcredentials.digitalpromise.org/explore/learner-variability-in-your-coaching-practice",
+            "student-work": "Yes",
+            "uid": "dp96",
+            "stack-id": "dp-stack24"
+        },
+        {
+            "stack": "DESIGNING FOR LEARNER VARIABILITY",
+            "badge": "Design Better Learning Experiences with Learner Variability - VILS",
+            "url": "https://microcredentials.digitalpromise.org/explore/learner-variability-designing-learning-experiences",
+            "student-work": "No",
+            "uid": "dp97",
+            "stack-id": "dp-stack24"
+        },
+        {
+            "stack": "DESIGNING FOR LEARNER VARIABILITY",
+            "badge": "Effective Use of Learner Profiles - VILS",
+            "url": "https://microcredentials.digitalpromise.org/explore/effective-use-of-learner-profiles-vils",
+            "student-work": "Yes",
+            "uid": "dp98",
+            "stack-id": "dp-stack24"
+        },
+        {
+            "stack": "DESIGNING FOR LEARNER VARIABILITY",
+            "badge": "Make Student Thinking Visible - VILS",
+            "url": "https://microcredentials.digitalpromise.org/explore/make-student-thinking-visible",
+            "student-work": "Yes",
+            "uid": "dp99",
+            "stack-id": "dp-stack24"
+        },
+        {
+            "stack": "DESIGNING FOR LEARNER VARIABILITY",
+            "badge": "Understanding Learner Variability - VILS",
+            "url": "https://microcredentials.digitalpromise.org/explore/learner-variability-understanding",
+            "student-work": "No",
+            "uid": "dp100",
+            "stack-id": "dp-stack24"
+        },
+        {
+            "stack": "DESIGNING FOR LEARNER VARIABILITY",
+            "badge": "Applying Learner Variability To Teaching Practices - VILS",
+            "url": "https://microcredentials.digitalpromise.org/explore/learner-variability-in-your-teaching-practice-2",
+            "student-work": "Yes",
+            "uid": "dp101",
+            "stack-id": "dp-stack24"
+        },
+        {
+            "stack": "DESIGNING INCLUSIVE AND ACCESSIBLE LEARNING",
+            "badge": "Building Powerful Community & Family Partnerships - VILS",
+            "url": "https://microcredentials.digitalpromise.org/explore/building-powerful-community-family-partnerships-vi",
+            "student-work": "Yes",
+            "uid": "dp102",
+            "stack-id": "dp-stack25"
+        },
+        {
+            "stack": "DESIGNING INCLUSIVE AND ACCESSIBLE LEARNING",
+            "badge": "Creating Digitally Inclusive and Accessible Learning Experiences - VILS",
+            "url": "https://microcredentials.digitalpromise.org/explore/creating-digitally-inclusive-and-accessible-learni",
+            "student-work": "No",
+            "uid": "dp103",
+            "stack-id": "dp-stack25"
+        },
+        {
+            "stack": "DESIGNING INCLUSIVE AND ACCESSIBLE LEARNING",
+            "badge": "Implementing Multimodal Learning - VILS",
+            "url": "https://microcredentials.digitalpromise.org/explore/implementing-multimodal-learning-vils",
+            "student-work": "Yes",
+            "uid": "dp104",
+            "stack-id": "dp-stack25"
+        },
+        {
+            "stack": "DESIGNING INCLUSIVE AND ACCESSIBLE LEARNING",
+            "badge": "Leveraging Flexible Learning Formats - VILS",
+            "url": "https://microcredentials.digitalpromise.org/explore/leveraging-flexible-learning-formats-vils",
+            "student-work": "Yes",
+            "uid": "dp105",
+            "stack-id": "dp-stack25"
+        },
+        {
+            "stack": "DESIGNING INCLUSIVE AND ACCESSIBLE LEARNING",
+            "badge": "Social-Emotional Learning in Today’s Classroom - VILS",
+            "url": "https://microcredentials.digitalpromise.org/explore/social-emotional-learning-in-todays-classroom-vils",
+            "student-work": "Yes",
+            "uid": "dp106",
+            "stack-id": "dp-stack25"
+        },
+        {
+            "stack": "DESIGNING INCLUSIVE AND ACCESSIBLE LEARNING",
+            "badge": "Station Rotation - VILS",
+            "url": "https://microcredentials.digitalpromise.org/explore/station-rotation-vils",
+            "student-work": "Yes",
+            "uid": "dp107",
+            "stack-id": "dp-stack25"
+        },
+        {
+            "stack": "DESIGNING INCLUSIVE AND ACCESSIBLE LEARNING",
+            "badge": "The Talk: Valuing Diversity in Teaching Practices - VILS",
+            "url": "https://microcredentials.digitalpromise.org/explore/the-talk-valuing-diversity-in-teaching-practices-v",
+            "student-work": "Yes",
+            "uid": "dp108",
+            "stack-id": "dp-stack25"
+        },
+        {
+            "stack": "DESIGNING INCLUSIVE AND ACCESSIBLE LEARNING",
+            "badge": "Creating a Collaborative Classroom Culture – VILS",
+            "url": "https://microcredentials.digitalpromise.org/explore/creating-a-collaborative-classroom-culture-vils",
+            "student-work": "Yes",
+            "uid": "dp109",
+            "stack-id": "dp-stack25"
+        },
+        {
+            "stack": "DIGITAL FLUENCY",
+            "badge": "Building a Collaborative Data Culture - VILS",
+            "url": "https://microcredentials.digitalpromise.org/explore/building-a-collaborative-data-culture-vils",
+            "student-work": "No",
+            "uid": "dp110",
+            "stack-id": "dp-stack26"
+        },
+        {
+            "stack": "DIGITAL FLUENCY",
+            "badge": "Developing and Facilitating Virtual Projects - VILS",
+            "url": "https://microcredentials.digitalpromise.org/explore/facilitating-project-based-learning-online",
+            "student-work": "No",
+            "uid": "dp111",
+            "stack-id": "dp-stack26"
+        },
+        {
+            "stack": "DIGITAL FLUENCY",
+            "badge": "Effectively Leveraging Virtual Reality in the Classroom - VILS",
+            "url": "https://microcredentials.digitalpromise.org/explore/effectively-leveraging-virtual-reality-in-the-clas",
+            "student-work": "No",
+            "uid": "dp112",
+            "stack-id": "dp-stack26"
+        },
+        {
+            "stack": "DIGITAL FLUENCY",
+            "badge": "Enhance Learning with Augmented Reality (AR) - VILS",
+            "url": "https://microcredentials.digitalpromise.org/explore/enhance-learning-with-augmented-reality-ar-vils",
+            "student-work": "No",
+            "uid": "dp113",
+            "stack-id": "dp-stack26"
+        },
+        {
+            "stack": "DIGITAL FLUENCY",
+            "badge": "Gamifying Learning - VILS",
+            "url": "https://microcredentials.digitalpromise.org/explore/gamifying-learning-vils",
+            "student-work": "Yes",
+            "uid": "dp114",
+            "stack-id": "dp-stack26"
+        },
+        {
+            "stack": "DIGITAL FLUENCY",
+            "badge": "Leverage the Power of Podcasts and Video - VILS",
+            "url": "https://microcredentials.digitalpromise.org/explore/leverage-the-power-of-podcasts-and-video-vils",
+            "student-work": "No",
+            "uid": "dp115",
+            "stack-id": "dp-stack26"
+        },
+        {
+            "stack": "DIGITAL FLUENCY",
+            "badge": "The Art of Content Curation – VILS",
+            "url": "https://microcredentials.digitalpromise.org/explore/the-art-of-content-curation-vils",
+            "student-work": "No",
+            "uid": "dp116",
+            "stack-id": "dp-stack26"
+        },
+        {
+            "stack": "DIGITAL FLUENCY",
+            "badge": "Evergreen Tools for Remote Learning -  VILS",
+            "url": "https://microcredentials.digitalpromise.org/explore/evergreen-tools-for-remote-learning-vils",
+            "student-work": "Yes",
+            "uid": "dp117",
+            "stack-id": "dp-stack26"
+        },
+        {
+            "stack": "EFFECTIVE COACHING",
+            "badge": "Coaching for Improvement",
+            "url": "https://microcredentials.digitalpromise.org/explore/coaching-for-improvement",
+            "student-work": "Yes",
+            "uid": "dp118",
+            "stack-id": "dp-stack27"
+        },
+        {
+            "stack": "EFFECTIVE COACHING",
+            "badge": "Collaborating with Administration",
+            "url": "https://microcredentials.digitalpromise.org/explore/collaborating-with-administration",
+            "student-work": "No",
+            "uid": "dp119",
+            "stack-id": "dp-stack27"
+        },
+        {
+            "stack": "EFFECTIVE COACHING",
+            "badge": "Connecting & Sharing with Networks",
+            "url": "https://microcredentials.digitalpromise.org/explore/connecting-sharing-with-networks",
+            "student-work": "No",
+            "uid": "dp120",
+            "stack-id": "dp-stack27"
+        },
+        {
+            "stack": "EFFECTIVE COACHING",
+            "badge": "Critical Conversations",
+            "url": "https://microcredentials.digitalpromise.org/explore/critical-conversations",
+            "student-work": "No",
+            "uid": "dp121",
+            "stack-id": "dp-stack27"
+        },
+        {
+            "stack": "EFFECTIVE COACHING",
+            "badge": "Cultivating Your Growth Mindset",
+            "url": "https://microcredentials.digitalpromise.org/explore/cultivating-your-growth-mindset",
+            "student-work": "No",
+            "uid": "dp122",
+            "stack-id": "dp-stack27"
+        },
+        {
+            "stack": "EFFECTIVE COACHING",
+            "badge": "Data-Driven Interventions",
+            "url": "https://microcredentials.digitalpromise.org/explore/data-driven-interventions",
+            "student-work": "No",
+            "uid": "dp123",
+            "stack-id": "dp-stack27"
+        },
+        {
+            "stack": "EFFECTIVE COACHING",
+            "badge": "Designing for Learning",
+            "url": "https://microcredentials.digitalpromise.org/explore/designing-for-learning",
+            "student-work": "No",
+            "uid": "dp124",
+            "stack-id": "dp-stack27"
+        },
+        {
+            "stack": "EFFECTIVE COACHING",
+            "badge": "Fostering a Collaborative Learning Culture",
+            "url": "https://microcredentials.digitalpromise.org/explore/fostering-a-collaborative-learning-culture",
+            "student-work": "No",
+            "uid": "dp125",
+            "stack-id": "dp-stack27"
+        },
+        {
+            "stack": "EFFECTIVE COACHING",
+            "badge": "Leading Active Professional Learning",
+            "url": "https://microcredentials.digitalpromise.org/explore/leading-active-professional-learning",
+            "student-work": "No",
+            "uid": "dp126",
+            "stack-id": "dp-stack27"
+        },
+        {
+            "stack": "EFFECTIVE COACHING",
+            "badge": "Observation & Feedback",
+            "url": "https://microcredentials.digitalpromise.org/explore/observation-feedback",
+            "student-work": "No",
+            "uid": "dp127",
+            "stack-id": "dp-stack27"
+        },
+        {
+            "stack": "ENGAGING STAKEHOLDERS IN EFFECTIVE COMMUNICATION",
+            "badge": "1. Identify Stakeholders",
+            "url": "https://microcredentials.digitalpromise.org/explore/identify-stakeholders",
+            "student-work": "No",
+            "uid": "dp128",
+            "stack-id": "dp-stack28"
+        },
+        {
+            "stack": "ENGAGING STAKEHOLDERS IN EFFECTIVE COMMUNICATION",
+            "badge": "2. Understand and Assess Stakeholders' Needs and Perspectives",
+            "url": "https://microcredentials.digitalpromise.org/explore/understand-and-assess-stakeholders-needs-and-persp",
+            "student-work": "No",
+            "uid": "dp129",
+            "stack-id": "dp-stack28"
+        },
+        {
+            "stack": "ENGAGING STAKEHOLDERS IN EFFECTIVE COMMUNICATION",
+            "badge": "3. Create a Plan to Engage Stakeholders",
+            "url": "https://microcredentials.digitalpromise.org/explore/create-a-plan-to-engage-stakeholders",
+            "student-work": "No",
+            "uid": "dp130",
+            "stack-id": "dp-stack28"
+        },
+        {
+            "stack": "ENGAGING STAKEHOLDERS IN EFFECTIVE COMMUNICATION",
+            "badge": "4. Effective Stakeholder Engagement",
+            "url": "https://microcredentials.digitalpromise.org/explore/effective-stakeholder-engagement",
+            "student-work": "Yes",
+            "uid": "dp131",
+            "stack-id": "dp-stack28"
+        },
+        {
+            "stack": "FAMILIES AS PARTNERS IN EDUCATION",
+            "badge": "1. Advantages of Families and Partners in Education",
+            "url": "https://microcredentials.digitalpromise.org/explore/1-advantages-of-families-and-partners-in-education",
+            "student-work": "No",
+            "uid": "dp132",
+            "stack-id": "dp-stack29"
+        },
+        {
+            "stack": "FAMILIES AS PARTNERS IN EDUCATION",
+            "badge": "2. Promoting Families as Partners in Education",
+            "url": "https://microcredentials.digitalpromise.org/explore/2-promoting-families-as-partners-in-education",
+            "student-work": "Yes",
+            "uid": "dp133",
+            "stack-id": "dp-stack29"
+        },
+        {
+            "stack": "FRACTIONS INSTRUCTION",
+            "badge": "Apply Fair Sharing - Demonstrating Understanding and Application of the Fair-Sharing Context",
+            "url": "https://microcredentials.digitalpromise.org/explore/apply-fair-sharing-demonstrating-understanding-and",
+            "student-work": "No",
+            "uid": "dp134",
+            "stack-id": "dp-stack30"
+        },
+        {
+            "stack": "FRACTIONS INSTRUCTION",
+            "badge": "Apply Number Lines - Demonstrating Application of the Number Lines in Fraction Instruction",
+            "url": "https://microcredentials.digitalpromise.org/explore/apply-number-lines-demonstrating-application-of-th",
+            "student-work": "No",
+            "uid": "dp135",
+            "stack-id": "dp-stack30"
+        },
+        {
+            "stack": "FRACTIONS INSTRUCTION",
+            "badge": "Build a Plan to Support Student Understanding of Fractions Using Fair-Sharing",
+            "url": "https://microcredentials.digitalpromise.org/explore/build-a-plan-to-support-student-understanding-of-f",
+            "student-work": "Yes",
+            "uid": "dp136",
+            "stack-id": "dp-stack30"
+        },
+        {
+            "stack": "FRACTIONS INSTRUCTION",
+            "badge": "Build a Plan to Support Student Understanding of Fractions Using Number Lines",
+            "url": "https://microcredentials.digitalpromise.org/explore/build-a-plan-to-support-student-understanding-of-2",
+            "student-work": "Yes",
+            "uid": "dp137",
+            "stack-id": "dp-stack30"
+        },
+        {
+            "stack": "FRACTIONS INSTRUCTION",
+            "badge": "Conduct a Student Interview Using Number Lines as the Primary Representational Tool",
+            "url": "https://microcredentials.digitalpromise.org/explore/conduct-a-student-interview-using-number-lines-as",
+            "student-work": "Yes",
+            "uid": "dp138",
+            "stack-id": "dp-stack30"
+        },
+        {
+            "stack": "FRACTIONS INSTRUCTION",
+            "badge": "Conduct a Student Interview Using the Context of Fair-Sharing",
+            "url": "https://microcredentials.digitalpromise.org/explore/conduct-a-student-interview-using-the-context-of-f",
+            "student-work": "Yes",
+            "uid": "dp139",
+            "stack-id": "dp-stack30"
+        },
+        {
+            "stack": "FRACTIONS INSTRUCTION",
+            "badge": "Try it today - Implementing a Fraction Lesson Using Number Lines",
+            "url": "https://microcredentials.digitalpromise.org/explore/try-it-today-implementing-a-fraction-lesson-usin-2",
+            "student-work": "Yes",
+            "uid": "dp140",
+            "stack-id": "dp-stack30"
+        },
+        {
+            "stack": "FRACTIONS INSTRUCTION",
+            "badge": "Try it today - Implementing a Fraction Lesson Using the Fair-Sharing Context",
+            "url": "https://microcredentials.digitalpromise.org/explore/try-it-today-implementing-a-fraction-lesson-using",
+            "student-work": "Yes",
+            "uid": "dp141",
+            "stack-id": "dp-stack30"
+        },
+        {
+            "stack": "GLOBAL GRADUATES",
+            "badge": "Check For Understanding",
+            "url": "https://microcredentials.digitalpromise.org/explore/check-for-understanding",
+            "student-work": "No",
+            "uid": "dp142",
+            "stack-id": "dp-stack31"
+        },
+        {
+            "stack": "GLOBAL GRADUATES",
+            "badge": "Collaborating in PLCs",
+            "url": "https://microcredentials.digitalpromise.org/explore/collaborating-in-plcs",
+            "student-work": "No",
+            "uid": "dp143",
+            "stack-id": "dp-stack31"
+        },
+        {
+            "stack": "GLOBAL GRADUATES",
+            "badge": "Communicating with Guardians",
+            "url": "https://microcredentials.digitalpromise.org/explore/communicating-with-guardians",
+            "student-work": "Yes",
+            "uid": "dp144",
+            "stack-id": "dp-stack31"
+        },
+        {
+            "stack": "GLOBAL GRADUATES",
+            "badge": "Connecting with Students",
+            "url": "https://microcredentials.digitalpromise.org/explore/connecting-with-students",
+            "student-work": "Yes",
+            "uid": "dp145",
+            "stack-id": "dp-stack31"
+        },
+        {
+            "stack": "GLOBAL GRADUATES",
+            "badge": "Creating Flexible Learning Environments",
+            "url": "https://microcredentials.digitalpromise.org/explore/creating-flexible-learning-environments",
+            "student-work": "No",
+            "uid": "dp146",
+            "stack-id": "dp-stack31"
+        },
+        {
+            "stack": "GLOBAL GRADUATES",
+            "badge": "Developing Educator Digital Portfolios",
+            "url": "https://microcredentials.digitalpromise.org/explore/developing-educator-digital-portfolios",
+            "student-work": "Yes",
+            "uid": "dp147",
+            "stack-id": "dp-stack31"
+        },
+        {
+            "stack": "GLOBAL GRADUATES",
+            "badge": "Developing Student Digital Portfolios",
+            "url": "https://microcredentials.digitalpromise.org/explore/developing-student-digital-portfolios",
+            "student-work": "Yes",
+            "uid": "dp148",
+            "stack-id": "dp-stack31"
+        },
+        {
+            "stack": "GLOBAL GRADUATES",
+            "badge": "Facilitating Classroom Meetings",
+            "url": "https://microcredentials.digitalpromise.org/explore/facilitating-classroom-meetings",
+            "student-work": "Yes",
+            "uid": "dp149",
+            "stack-id": "dp-stack31"
+        },
+        {
+            "stack": "GLOBAL GRADUATES",
+            "badge": "Seeking Student Input",
+            "url": "https://microcredentials.digitalpromise.org/explore/seeking-student-input",
+            "student-work": "Yes",
+            "uid": "dp150",
+            "stack-id": "dp-stack31"
+        },
+        {
+            "stack": "GLOBAL GRADUATES",
+            "badge": "Using Exit Tickets Effectively",
+            "url": "https://microcredentials.digitalpromise.org/explore/using-exit-tickets-effectively",
+            "student-work": "Yes",
+            "uid": "dp151",
+            "stack-id": "dp-stack31"
+        },
+        {
+            "stack": "GLOBAL GRADUATES",
+            "badge": "Using Research to Inform Teaching",
+            "url": "https://microcredentials.digitalpromise.org/explore/using-research-to-inform-teaching",
+            "student-work": "No",
+            "uid": "dp152",
+            "stack-id": "dp-stack31"
+        },
+        {
+            "stack": "HYBRID LEARNING",
+            "badge": "Moving Forward with Hybrid Learning - VILS",
+            "url": "https://microcredentials.digitalpromise.org/explore/moving-forward-with-hybrid-learning",
+            "student-work": "No",
+            "uid": "dp153",
+            "stack-id": "dp-stack32"
+        },
+        {
+            "stack": "LANGUAGE ACQUISITION BEST PRACTICES",
+            "badge": "Authentic Resources",
+            "url": "https://microcredentials.digitalpromise.org/explore/authentic-resources",
+            "student-work": "Yes",
+            "uid": "dp154",
+            "stack-id": "dp-stack33"
+        },
+        {
+            "stack": "LANGUAGE ACQUISITION BEST PRACTICES",
+            "badge": "Design for Conversations",
+            "url": "https://microcredentials.digitalpromise.org/explore/design-for-conversations",
+            "student-work": "Yes",
+            "uid": "dp155",
+            "stack-id": "dp-stack33"
+        },
+        {
+            "stack": "LANGUAGE ACQUISITION BEST PRACTICES",
+            "badge": "Designing a Task-based Activity in a Foreign Language Classroom",
+            "url": "https://microcredentials.digitalpromise.org/explore/designing-a-task-based-activity-in-a-foreign-langu",
+            "student-work": "Yes",
+            "uid": "dp156",
+            "stack-id": "dp-stack33"
+        },
+        {
+            "stack": "LANGUAGE ACQUISITION BEST PRACTICES",
+            "badge": "Immersing Students in the Target Language",
+            "url": "https://microcredentials.digitalpromise.org/explore/immersing-students-in-the-target-language",
+            "student-work": "Yes",
+            "uid": "dp157",
+            "stack-id": "dp-stack33"
+        },
+        {
+            "stack": "LANGUAGE ACQUISITION BEST PRACTICES",
+            "badge": "Intercultural Competence for Language Teaching",
+            "url": "https://microcredentials.digitalpromise.org/explore/intercultural-competence-for-language-teaching",
+            "student-work": "No",
+            "uid": "dp158",
+            "stack-id": "dp-stack33"
+        },
+        {
+            "stack": "LEADING WITH PURPOSE",
+            "badge": "1. Leadership Strengths",
+            "url": "https://microcredentials.digitalpromise.org/explore/leadership-strengths",
+            "student-work": "No",
+            "uid": "dp159",
+            "stack-id": "dp-stack34"
+        },
+        {
+            "stack": "LEADING WITH PURPOSE",
+            "badge": "2. Facilitate Effective Teams",
+            "url": "https://microcredentials.digitalpromise.org/explore/facilitate-effective-teams",
+            "student-work": "No",
+            "uid": "dp160",
+            "stack-id": "dp-stack34"
+        },
+        {
+            "stack": "LEADING WITH PURPOSE",
+            "badge": "3. Leading with a Shared Purpose",
+            "url": "https://microcredentials.digitalpromise.org/explore/leading-with-a-shared-purpose",
+            "student-work": "No",
+            "uid": "dp161",
+            "stack-id": "dp-stack34"
+        },
+        {
+            "stack": "LEARNER VARIABILITY",
+            "badge": "Apply Student-centered Strategies to Support Learning Differences",
+            "url": "https://microcredentials.digitalpromise.org/explore/apply-student-centered-strategies-to-support-learn",
+            "student-work": "Yes",
+            "uid": "dp162",
+            "stack-id": "dp-stack35"
+        },
+        {
+            "stack": "LEARNER VARIABILITY",
+            "badge": "Attention",
+            "url": "https://microcredentials.digitalpromise.org/explore/attention",
+            "student-work": "Yes",
+            "uid": "dp163",
+            "stack-id": "dp-stack35"
+        },
+        {
+            "stack": "LEARNER VARIABILITY",
+            "badge": "Auditory Processing",
+            "url": "https://microcredentials.digitalpromise.org/explore/auditory-processing",
+            "student-work": "Yes",
+            "uid": "dp164",
+            "stack-id": "dp-stack35"
+        },
+        {
+            "stack": "LEARNER VARIABILITY",
+            "badge": "Build a Student-centered Plan to Support Learning Differences",
+            "url": "https://microcredentials.digitalpromise.org/explore/build-a-student-centered-plan-to-support-learning",
+            "student-work": "No",
+            "uid": "dp165",
+            "stack-id": "dp-stack35"
+        },
+        {
+            "stack": "LEARNER VARIABILITY",
+            "badge": "Emotional Regulation",
+            "url": "https://microcredentials.digitalpromise.org/explore/emotional-regulation",
+            "student-work": "Yes",
+            "uid": "dp166",
+            "stack-id": "dp-stack35"
+        },
+        {
+            "stack": "LEARNER VARIABILITY",
+            "badge": "Engage Your Peers in Supporting Students' Learning Differences",
+            "url": "https://microcredentials.digitalpromise.org/explore/engage-your-peers-in-supporting-students-learning",
+            "student-work": "No",
+            "uid": "dp167",
+            "stack-id": "dp-stack35"
+        },
+        {
+            "stack": "LEARNER VARIABILITY",
+            "badge": "Foundations of Practice in Executive Function",
+            "url": "https://microcredentials.digitalpromise.org/explore/foundations-of-practice-in-executive-function",
+            "student-work": "No",
+            "uid": "dp168",
+            "stack-id": "dp-stack35"
+        },
+        {
+            "stack": "LEARNER VARIABILITY",
+            "badge": "Foundations of Practice in Learner Motivation",
+            "url": "https://microcredentials.digitalpromise.org/explore/foundations-of-practice-in-learner-motivation",
+            "student-work": "No",
+            "uid": "dp169",
+            "stack-id": "dp-stack35"
+        },
+        {
+            "stack": "LEARNER VARIABILITY",
+            "badge": "Foundations of Practice in Working Memory",
+            "url": "https://microcredentials.digitalpromise.org/explore/foundations-of-practice-in-working-memory",
+            "student-work": "No",
+            "uid": "dp170",
+            "stack-id": "dp-stack35"
+        },
+        {
+            "stack": "LEARNER VARIABILITY",
+            "badge": "Inhibition",
+            "url": "https://microcredentials.digitalpromise.org/explore/inhibition",
+            "student-work": "Yes",
+            "uid": "dp171",
+            "stack-id": "dp-stack35"
+        },
+        {
+            "stack": "LEARNER VARIABILITY",
+            "badge": "Relationship Skills",
+            "url": "https://microcredentials.digitalpromise.org/explore/relationship-skills",
+            "student-work": "Yes",
+            "uid": "dp172",
+            "stack-id": "dp-stack35"
+        },
+        {
+            "stack": "LEARNER VARIABILITY",
+            "badge": "Responsible Decision-Making",
+            "url": "https://microcredentials.digitalpromise.org/explore/responsible-decision-making",
+            "student-work": "Yes",
+            "uid": "dp173",
+            "stack-id": "dp-stack35"
+        },
+        {
+            "stack": "LEARNER VARIABILITY",
+            "badge": "Self-Awareness",
+            "url": "https://microcredentials.digitalpromise.org/explore/self-awareness",
+            "student-work": "Yes",
+            "uid": "dp174",
+            "stack-id": "dp-stack35"
+        },
+        {
+            "stack": "LEARNER VARIABILITY",
+            "badge": "Self-Regulation",
+            "url": "https://microcredentials.digitalpromise.org/explore/self-regulation",
+            "student-work": "Yes",
+            "uid": "dp175",
+            "stack-id": "dp-stack35"
+        },
+        {
+            "stack": "LEARNER VARIABILITY",
+            "badge": "Social Awareness",
+            "url": "https://microcredentials.digitalpromise.org/explore/social-awareness",
+            "student-work": "Yes",
+            "uid": "dp176",
+            "stack-id": "dp-stack35"
+        },
+        {
+            "stack": "LEARNER VARIABILITY",
+            "badge": "Speed of Processing",
+            "url": "https://microcredentials.digitalpromise.org/explore/speed-of-processing",
+            "student-work": "Yes",
+            "uid": "dp177",
+            "stack-id": "dp-stack35"
+        },
+        {
+            "stack": "LEARNER VARIABILITY",
+            "badge": "Visual Processing",
+            "url": "https://microcredentials.digitalpromise.org/explore/visual-processing",
+            "student-work": "Yes",
+            "uid": "dp178",
+            "stack-id": "dp-stack35"
+        },
+        {
+            "stack": "LEARNING THROUGH INQUIRY",
+            "badge": "Adopt Inquiry for Learning",
+            "url": "https://microcredentials.digitalpromise.org/explore/adopt-inquiry-for-learning",
+            "student-work": "No",
+            "uid": "dp179",
+            "stack-id": "dp-stack36"
+        },
+        {
+            "stack": "LEARNING THROUGH INQUIRY",
+            "badge": "Assessing Inquiry",
+            "url": "https://microcredentials.digitalpromise.org/explore/assessing-inquiry",
+            "student-work": "No",
+            "uid": "dp180",
+            "stack-id": "dp-stack36"
+        },
+        {
+            "stack": "LEARNING THROUGH INQUIRY",
+            "badge": "Developing Inquiry Environments",
+            "url": "https://microcredentials.digitalpromise.org/explore/developing-inquiry-environments",
+            "student-work": "No",
+            "uid": "dp181",
+            "stack-id": "dp-stack36"
+        },
+        {
+            "stack": "LEARNING THROUGH INQUIRY",
+            "badge": "Embracing Your Entrepreneurial Mindset",
+            "url": "https://microcredentials.digitalpromise.org/explore/embracing-your-entrepreneurial-mindset",
+            "student-work": "No",
+            "uid": "dp182",
+            "stack-id": "dp-stack36"
+        },
+        {
+            "stack": "LITERACY STRATEGIES FOR DEEPER LEARNING",
+            "badge": "Annotation Strategies for Deeper Learning",
+            "url": "https://microcredentials.digitalpromise.org/explore/annotation-strategies-for-deeper-learning",
+            "student-work": "Yes",
+            "uid": "dp183",
+            "stack-id": "dp-stack37"
+        },
+        {
+            "stack": "MEDIA LITERACY",
+            "badge": "Assessing Student Media",
+            "url": "https://microcredentials.digitalpromise.org/explore/assessing-student-media",
+            "student-work": "Yes",
+            "uid": "dp184",
+            "stack-id": "dp-stack38"
+        },
+        {
+            "stack": "MEDIA LITERACY",
+            "badge": "Creating a Code of Conduct",
+            "url": "https://microcredentials.digitalpromise.org/explore/creating-a-code-of-conduct",
+            "student-work": "No",
+            "uid": "dp185",
+            "stack-id": "dp-stack38"
+        },
+        {
+            "stack": "MEDIA LITERACY",
+            "badge": "Critically Analyzing Media",
+            "url": "https://microcredentials.digitalpromise.org/explore/critically-analyzing-media-2",
+            "student-work": "Yes",
+            "uid": "dp186",
+            "stack-id": "dp-stack38"
+        },
+        {
+            "stack": "MEDIA LITERACY",
+            "badge": "Evaluating Online Information",
+            "url": "https://microcredentials.digitalpromise.org/explore/evaluating-online-information",
+            "student-work": "Yes",
+            "uid": "dp187",
+            "stack-id": "dp-stack38"
+        },
+        {
+            "stack": "MEDIA LITERACY",
+            "badge": "Evaluating Online Tools for Classroom Use",
+            "url": "https://microcredentials.digitalpromise.org/explore/evaluating-online-tools-for-classroom-use",
+            "student-work": "No",
+            "uid": "dp188",
+            "stack-id": "dp-stack38"
+        },
+        {
+            "stack": "MEDIA LITERACY",
+            "badge": "Implementing Media Projects in Early Childhood",
+            "url": "https://microcredentials.digitalpromise.org/explore/implementing-media-projects-in-early-childhood",
+            "student-work": "Yes",
+            "uid": "dp189",
+            "stack-id": "dp-stack38"
+        },
+        {
+            "stack": "MEDIA LITERACY",
+            "badge": "Implementing Media Projects in the Upper Grades",
+            "url": "https://microcredentials.digitalpromise.org/explore/implementing-media-projects-in-the-upper-grades",
+            "student-work": "Yes",
+            "uid": "dp190",
+            "stack-id": "dp-stack38"
+        },
+        {
+            "stack": "MEDIA LITERACY",
+            "badge": "Making Media for Classroom Use: Audio and Video",
+            "url": "https://microcredentials.digitalpromise.org/explore/making-media-for-classroom-use-audio-and-video",
+            "student-work": "No",
+            "uid": "dp191",
+            "stack-id": "dp-stack38"
+        },
+        {
+            "stack": "MEDIA LITERACY",
+            "badge": "Making Media for Classroom Use: Images, Graphics and Interactives",
+            "url": "https://microcredentials.digitalpromise.org/explore/making-media-for-classroom-use-images-graphics-and",
+            "student-work": "No",
+            "uid": "dp192",
+            "stack-id": "dp-stack38"
+        },
+        {
+            "stack": "MIND, BRAIN, EDUCATION SCIENCE",
+            "badge": "Neuro-truths in the Classroom",
+            "url": "https://microcredentials.digitalpromise.org/explore/neuro-truths-in-the-classroom",
+            "student-work": "No",
+            "uid": "dp193",
+            "stack-id": "dp-stack39"
+        },
+        {
+            "stack": "MIND, BRAIN, EDUCATION SCIENCE",
+            "badge": "Neuromyth Busting",
+            "url": "https://microcredentials.digitalpromise.org/explore/neuromyth-busting",
+            "student-work": "No",
+            "uid": "dp194",
+            "stack-id": "dp-stack39"
+        },
+        {
+            "stack": "MIND, BRAIN, EDUCATION SCIENCE",
+            "badge": "Neuroplasticity: Educators as Brain-changers",
+            "url": "https://microcredentials.digitalpromise.org/explore/neuroplasticity-educators-as-brain-changers",
+            "student-work": "Yes",
+            "uid": "dp195",
+            "stack-id": "dp-stack39"
+        },
+        {
+            "stack": "MODELS IN INSTRUCTIONAL PRACTICE",
+            "badge": "Developing and Using Models",
+            "url": "https://microcredentials.digitalpromise.org/explore/developing-and-using-models",
+            "student-work": "Yes",
+            "uid": "dp196",
+            "stack-id": "dp-stack40"
+        },
+        {
+            "stack": "MODERN CLASSROOMS",
+            "badge": "Planning for Modern Classroom Instruction",
+            "url": "https://microcredentials.digitalpromise.org/explore/planning-for-modern-classroom-instruction",
+            "student-work": "No",
+            "uid": "dp197",
+            "stack-id": "dp-stack41"
+        },
+        {
+            "stack": "MOTIVATING LEARNERS",
+            "badge": "1. Motivation and the Learner Environment",
+            "url": "https://microcredentials.digitalpromise.org/explore/1-motivation-and-the-learner-environment",
+            "student-work": "No",
+            "uid": "dp198",
+            "stack-id": "dp-stack42"
+        },
+        {
+            "stack": "MOTIVATING LEARNERS",
+            "badge": "2. Fostering Motivation Through Interactions",
+            "url": "https://microcredentials.digitalpromise.org/explore/2-fostering-motivation-through-interactions",
+            "student-work": "No",
+            "uid": "dp199",
+            "stack-id": "dp-stack42"
+        },
+        {
+            "stack": "MOTIVATING LEARNERS",
+            "badge": "3. Planning for Student Motivation",
+            "url": "https://microcredentials.digitalpromise.org/explore/3-planning-for-student-motivation",
+            "student-work": "No",
+            "uid": "dp200",
+            "stack-id": "dp-stack42"
+        },
+        {
+            "stack": "PERSONALIZED LEARNING",
+            "badge": "Amplify Learner Voice",
+            "url": "https://microcredentials.digitalpromise.org/explore/amplify-learner-voice",
+            "student-work": "Yes",
+            "uid": "dp201",
+            "stack-id": "dp-stack43"
+        },
+        {
+            "stack": "PERSONALIZED LEARNING",
+            "badge": "Customize the Learning Experience",
+            "url": "https://microcredentials.digitalpromise.org/explore/customize-the-learning-experience",
+            "student-work": "No",
+            "uid": "dp202",
+            "stack-id": "dp-stack43"
+        },
+        {
+            "stack": "PERSONALIZED LEARNING",
+            "badge": "Develop Learner Agency",
+            "url": "https://microcredentials.digitalpromise.org/explore/develop-learner-agency",
+            "student-work": "Yes",
+            "uid": "dp203",
+            "stack-id": "dp-stack43"
+        },
+        {
+            "stack": "PERSONALIZED LEARNING - CORE COMPONENTS",
+            "badge": "Customized Learning Paths",
+            "url": "https://microcredentials.digitalpromise.org/explore/customized-learning-paths-2",
+            "student-work": "No",
+            "uid": "dp204",
+            "stack-id": "dp-stack44"
+        },
+        {
+            "stack": "PERSONALIZED LEARNING - CORE COMPONENTS",
+            "badge": "Learner Profile",
+            "url": "https://microcredentials.digitalpromise.org/explore/learner-profile",
+            "student-work": "Yes",
+            "uid": "dp205",
+            "stack-id": "dp-stack44"
+        },
+        {
+            "stack": "PERSONALIZED LEARNING - CORE COMPONENTS",
+            "badge": "Proficiency-Based Progress",
+            "url": "https://microcredentials.digitalpromise.org/explore/proficiency-based-progress-2",
+            "student-work": "Yes",
+            "uid": "dp206",
+            "stack-id": "dp-stack44"
+        },
+        {
+            "stack": "PERSONALIZED LEARNING - LEARNING & TEACHING",
+            "badge": "Learner Voice Infused",
+            "url": "https://microcredentials.digitalpromise.org/explore/learner-voice-infused-4",
+            "student-work": "Yes",
+            "uid": "dp207",
+            "stack-id": "dp-stack45"
+        },
+        {
+            "stack": "PERSONALIZED LEARNING - LEARNING & TEACHING",
+            "badge": "Standards Guided Learning",
+            "url": "https://microcredentials.digitalpromise.org/explore/standards-guided-learning-2",
+            "student-work": "No",
+            "uid": "dp208",
+            "stack-id": "dp-stack45"
+        },
+        {
+            "stack": "PERSONALIZED LEARNING - LEARNING & TEACHING ELEMENTS",
+            "badge": "Personal Learning Goals",
+            "url": "https://microcredentials.digitalpromise.org/explore/personal-learning-goals",
+            "student-work": "Yes",
+            "uid": "dp209",
+            "stack-id": "dp-stack46"
+        },
+        {
+            "stack": "PERSONALIZED LEARNING - RELATIONSHIPS & ROLES ELEMENTS",
+            "badge": "Learner Independence",
+            "url": "https://microcredentials.digitalpromise.org/explore/learner-independence",
+            "student-work": "No",
+            "uid": "dp210",
+            "stack-id": "dp-stack47"
+        },
+        {
+            "stack": "REFUGEE EDUCATORS",
+            "badge": "Cultural Proficiency & Culturally Sustaining Pedagogy in Refugee Education",
+            "url": "https://microcredentials.digitalpromise.org/explore/cultural-proficiency-culturally-sustaining-pedag-2",
+            "student-work": "No",
+            "uid": "dp211",
+            "stack-id": "dp-stack48"
+        },
+        {
+            "stack": "REFUGEE EDUCATORS",
+            "badge": "Differentiating Instruction to Support Refugee Students",
+            "url": "https://microcredentials.digitalpromise.org/explore/differentiating-instruction-to-support-refugee-s-2",
+            "student-work": "Yes",
+            "uid": "dp212",
+            "stack-id": "dp-stack48"
+        },
+        {
+            "stack": "REFUGEE EDUCATORS",
+            "badge": "Scaffolding Learning to Support Refugee Students",
+            "url": "https://microcredentials.digitalpromise.org/explore/scaffolding-learning-to-support-refugee-students-2",
+            "student-work": "No",
+            "uid": "dp213",
+            "stack-id": "dp-stack48"
+        },
+        {
+            "stack": "REFUGEE EDUCATORS",
+            "badge": "Social and Emotional Learning & Trauma-Informed Approaches in Refugee Education",
+            "url": "https://microcredentials.digitalpromise.org/explore/social-and-emotional-learning-trauma-informed-ap-2",
+            "student-work": "Yes",
+            "uid": "dp214",
+            "stack-id": "dp-stack48"
+        },
+        {
+            "stack": "REVEAL THINKING FOR DEEPER LEARNING",
+            "badge": "Eliciting Metacognition while Reading",
+            "url": "https://microcredentials.digitalpromise.org/explore/eliciting-metacognition-while-reading",
+            "student-work": "Yes",
+            "uid": "dp215",
+            "stack-id": "dp-stack49"
+        },
+        {
+            "stack": "REVEAL THINKING FOR DEEPER LEARNING",
+            "badge": "Feedback for Deeper Learning",
+            "url": "https://microcredentials.digitalpromise.org/explore/feedback-for-deeper-learning",
+            "student-work": "Yes",
+            "uid": "dp216",
+            "stack-id": "dp-stack49"
+        },
+        {
+            "stack": "REVEAL THINKING FOR DEEPER LEARNING",
+            "badge": "Formative Assessment for Deeper Learning",
+            "url": "https://microcredentials.digitalpromise.org/explore/formative-assessment-for-deeper-learning",
+            "student-work": "Yes",
+            "uid": "dp217",
+            "stack-id": "dp-stack49"
+        },
+        {
+            "stack": "SCHOOL-BASED MENTAL HEALTH RESPONSE",
+            "badge": "Helping Students Who Experience Negative Emotions",
+            "url": "https://microcredentials.digitalpromise.org/explore/helping-students-who-experience-negative-emotions",
+            "student-work": "Yes",
+            "uid": "dp218",
+            "stack-id": "dp-stack50"
+        },
+        {
+            "stack": "SUPPORT THINKING FOR DEEPER LEARNING",
+            "badge": "Building Vocabulary for Understanding and Transfer",
+            "url": "https://microcredentials.digitalpromise.org/explore/building-vocabulary-for-understanding-and-transfer",
+            "student-work": "Yes",
+            "uid": "dp219",
+            "stack-id": "dp-stack51"
+        },
+        {
+            "stack": "SUPPORT THINKING FOR DEEPER LEARNING",
+            "badge": "Creating Text Sets for Deeper Learning",
+            "url": "https://microcredentials.digitalpromise.org/explore/creating-text-sets-for-deeper-learning",
+            "student-work": "Yes",
+            "uid": "dp220",
+            "stack-id": "dp-stack51"
+        },
+        {
+            "stack": "SUPPORT THINKING FOR DEEPER LEARNING",
+            "badge": "Scaffolding Challenging Texts for Growing Readers",
+            "url": "https://microcredentials.digitalpromise.org/explore/scaffolding-challenging-texts-for-growing-readers",
+            "student-work": "Yes",
+            "uid": "dp221",
+            "stack-id": "dp-stack51"
+        },
+        {
+            "stack": "SUPPORTING ENGLISH LEARNERS: CONSTRUCTIVE CONVERSATIONS",
+            "badge": "Assessing Conversations",
+            "url": "https://microcredentials.digitalpromise.org/explore/assessing-conversations",
+            "student-work": "Yes",
+            "uid": "dp222",
+            "stack-id": "dp-stack52"
+        },
+        {
+            "stack": "SUPPORTING ENGLISH LEARNERS: CONSTRUCTIVE CONVERSATIONS",
+            "badge": "Creating Effective Conversation Prompts",
+            "url": "https://microcredentials.digitalpromise.org/explore/creating-effective-conversation-prompts",
+            "student-work": "Yes",
+            "uid": "dp223",
+            "stack-id": "dp-stack52"
+        },
+        {
+            "stack": "SUPPORTING ENGLISH LEARNERS: CONSTRUCTIVE CONVERSATIONS",
+            "badge": "Helping Students Clarify and Support Their Ideas",
+            "url": "https://microcredentials.digitalpromise.org/explore/helping-students-clarify-and-support-their-ideas",
+            "student-work": "Yes",
+            "uid": "dp224",
+            "stack-id": "dp-stack52"
+        },
+        {
+            "stack": "SUPPORTING ENGLISH LEARNERS: LANGUAGE FUNDAMENTALS",
+            "badge": "Understanding the Role of Language in Content Learning",
+            "url": "https://microcredentials.digitalpromise.org/explore/understanding-the-role-of-language-in-content-lear",
+            "student-work": "No",
+            "uid": "dp225",
+            "stack-id": "dp-stack53"
+        },
+        {
+            "stack": "SUPPORTING ENGLISH LEARNERS: MATHEMATICAL LANGUAGE ROUTINES",
+            "badge": "Designing and Using Information Gap Activities",
+            "url": "https://microcredentials.digitalpromise.org/explore/designing-and-using-information-gap-activities",
+            "student-work": "Yes",
+            "uid": "dp226",
+            "stack-id": "dp-stack54"
+        },
+        {
+            "stack": "SUPPORTING ENGLISH LEARNERS: MATHEMATICAL LANGUAGE ROUTINES",
+            "badge": "Develop Students' Abilities to Critique and Clarify the Reasoning of Others",
+            "url": "https://microcredentials.digitalpromise.org/explore/develop-students-abilities-to-critique-and-clarify",
+            "student-work": "Yes",
+            "uid": "dp227",
+            "stack-id": "dp-stack54"
+        },
+        {
+            "stack": "SUPPORTING ENGLISH LEARNERS: MATHEMATICAL LANGUAGE ROUTINES",
+            "badge": "Stronger and Clearer Each Time",
+            "url": "https://microcredentials.digitalpromise.org/explore/stronger-and-clearer-each-time",
+            "student-work": "Yes",
+            "uid": "dp228",
+            "stack-id": "dp-stack54"
+        },
+        {
+            "stack": "TEACHER PROTOCOLS",
+            "badge": "Activating Prior Knowledge",
+            "url": "https://microcredentials.digitalpromise.org/explore/activating-prior-knowledge",
+            "student-work": "Yes",
+            "uid": "dp229",
+            "stack-id": "dp-stack55"
+        },
+        {
+            "stack": "TEACHER PROTOCOLS",
+            "badge": "Jigsaw",
+            "url": "https://microcredentials.digitalpromise.org/explore/jigsaw",
+            "student-work": "Yes",
+            "uid": "dp230",
+            "stack-id": "dp-stack55"
+        },
+        {
+            "stack": "TEACHER PROTOCOLS",
+            "badge": "Provocative Prompts",
+            "url": "https://microcredentials.digitalpromise.org/explore/provocative-prompts",
+            "student-work": "Yes",
+            "uid": "dp231",
+            "stack-id": "dp-stack55"
+        },
+        {
+            "stack": "TEACHER PROTOCOLS",
+            "badge": "Think-Pair-Share for Critical Thinking",
+            "url": "https://microcredentials.digitalpromise.org/explore/think-pair-share-for-critical-thinking",
+            "student-work": "Yes",
+            "uid": "dp232",
+            "stack-id": "dp-stack55"
+        },
+        {
+            "stack": "TEACHER PROTOCOLS",
+            "badge": "Wait Time",
+            "url": "https://microcredentials.digitalpromise.org/explore/wait-time",
+            "student-work": "Yes",
+            "uid": "dp233",
+            "stack-id": "dp-stack55"
+        },
+        {
+            "stack": "TEACHING STUDENTS WITH DISABILITIES",
+            "badge": "Co-Teaching for Educators of Students with Disabilities",
+            "url": "https://microcredentials.digitalpromise.org/explore/co-teaching-for-educators-of-students-with-disabil",
+            "student-work": "Yes",
+            "uid": "dp234",
+            "stack-id": "dp-stack56"
+        },
+        {
+            "stack": "TEACHING STUDENTS WITH DISABILITIES",
+            "badge": "Curriculum-Based Measurement",
+            "url": "https://microcredentials.digitalpromise.org/explore/curriculum-based-measurement",
+            "student-work": "Yes",
+            "uid": "dp235",
+            "stack-id": "dp-stack56"
+        },
+        {
+            "stack": "TEACHING STUDENTS WITH DISABILITIES",
+            "badge": "Developing Leadership Opportunities for Students with Disabilities",
+            "url": "https://microcredentials.digitalpromise.org/explore/developing-leadership-opportunities-for-students-w",
+            "student-work": "Yes",
+            "uid": "dp236",
+            "stack-id": "dp-stack56"
+        },
+        {
+            "stack": "TEACHING STUDENTS WITH DISABILITIES",
+            "badge": "Eliciting Student Thinking",
+            "url": "https://microcredentials.digitalpromise.org/explore/eliciting-student-thinking",
+            "student-work": "Yes",
+            "uid": "dp237",
+            "stack-id": "dp-stack56"
+        },
+        {
+            "stack": "TEACHING STUDENTS WITH DISABILITIES",
+            "badge": "Interdisciplinary Literacy Practices: Recognize that Text is Anything that Communicates a Message",
+            "url": "https://microcredentials.digitalpromise.org/explore/interdisciplinary-literacy-practices-recognize-tha",
+            "student-work": "Yes",
+            "uid": "dp238",
+            "stack-id": "dp-stack56"
+        },
+        {
+            "stack": "TEACHING STUDENTS WITH DISABILITIES",
+            "badge": "Narrowing the Focus: Adapting Math Lessons or Activities for Students with Disabilities",
+            "url": "https://microcredentials.digitalpromise.org/explore/narrowing-the-focus-adapting-math-lessons-or-activ",
+            "student-work": "Yes",
+            "uid": "dp239",
+            "stack-id": "dp-stack56"
+        },
+        {
+            "stack": "TEACHING STUDENTS WITH DISABILITIES",
+            "badge": "Providing Actionable Feedback to Advance Student Outcomes",
+            "url": "https://microcredentials.digitalpromise.org/explore/providing-actionable-feedback-to-advance-student-o",
+            "student-work": "Yes",
+            "uid": "dp240",
+            "stack-id": "dp-stack56"
+        },
+        {
+            "stack": "TEACHING STUDENTS WITH DISABILITIES",
+            "badge": "Student-Driven Inquiry in Math: Using the Question Formulation Technique",
+            "url": "https://microcredentials.digitalpromise.org/explore/student-driven-inquiry-in-math-using-the-question",
+            "student-work": "Yes",
+            "uid": "dp241",
+            "stack-id": "dp-stack56"
+        },
+        {
+            "stack": "TEACHING STUDENTS WITH DISABILITIES",
+            "badge": "Using Direct Measures of Assessment in Progress Monitoring for Students with Disabilities",
+            "url": "https://microcredentials.digitalpromise.org/explore/using-direct-measures-of-assessment-in-progress-mo",
+            "student-work": "Yes",
+            "uid": "dp242",
+            "stack-id": "dp-stack56"
+        },
+        {
+            "stack": "TEACHING STUDENTS WITH DISABILITIES",
+            "badge": "Using Indirect Measures of Student Learning in Progress Monitoring for Students with Disabilities",
+            "url": "https://microcredentials.digitalpromise.org/explore/using-indirect-measures-of-student-learning-in-pro",
+            "student-work": "Yes",
+            "uid": "dp243",
+            "stack-id": "dp-stack56"
+        },
+        {
+            "stack": "TEACHING STUDENTS WITH DISABILITIES",
+            "badge": "Using Station Teaching for Students with Disabilities",
+            "url": "https://microcredentials.digitalpromise.org/explore/using-station-teaching-for-students-with-disabilit",
+            "student-work": "Yes",
+            "uid": "dp244",
+            "stack-id": "dp-stack56"
+        },
+        {
+            "stack": "TEACHING STUDENTS WITH DISABILITIES",
+            "badge": "Visual Schedules",
+            "url": "https://microcredentials.digitalpromise.org/explore/visual-schedules",
+            "student-work": "Yes",
+            "uid": "dp245",
+            "stack-id": "dp-stack56"
+        },
+        {
+            "stack": "TECHNOLOGY COACHING",
+            "badge": "Engaging in Continuous Learning about Technology Coaching",
+            "url": "https://microcredentials.digitalpromise.org/explore/engaging-in-continuous-learning-about-technology-c",
+            "student-work": "No",
+            "uid": "dp246",
+            "stack-id": "dp-stack57"
+        },
+        {
+            "stack": "TECHNOLOGY COACHING",
+            "badge": "Managing Technology-Rich Classrooms",
+            "url": "https://microcredentials.digitalpromise.org/explore/managing-technology-rich-classrooms",
+            "student-work": "Yes",
+            "uid": "dp247",
+            "stack-id": "dp-stack57"
+        },
+        {
+            "stack": "TECHNOLOGY COACHING",
+            "badge": "Promoting Digital Citizenship",
+            "url": "https://microcredentials.digitalpromise.org/explore/promoting-digital-citizenship",
+            "student-work": "No",
+            "uid": "dp248",
+            "stack-id": "dp-stack57"
+        },
+        {
+            "stack": "TECHNOLOGY COACHING",
+            "badge": "Providing Technology Resources",
+            "url": "https://microcredentials.digitalpromise.org/explore/providing-technology-resources",
+            "student-work": "No",
+            "uid": "dp249",
+            "stack-id": "dp-stack57"
+        },
+        {
+            "stack": "TECHNOLOGY COACHING",
+            "badge": "Reflection on Practice",
+            "url": "https://microcredentials.digitalpromise.org/explore/reflection-on-practice",
+            "student-work": "Yes",
+            "uid": "dp250",
+            "stack-id": "dp-stack57"
+        },
+        {
+            "stack": "TECHNOLOGY COACHING",
+            "badge": "Technology for Assessment I",
+            "url": "https://microcredentials.digitalpromise.org/explore/technology-for-assessment-i",
+            "student-work": "Yes",
+            "uid": "dp251",
+            "stack-id": "dp-stack57"
+        },
+        {
+            "stack": "TECHNOLOGY COACHING",
+            "badge": "Technology for Assessment II",
+            "url": "https://microcredentials.digitalpromise.org/explore/technology-for-assessment-ii",
+            "student-work": "Yes",
+            "uid": "dp252",
+            "stack-id": "dp-stack57"
+        },
+        {
+            "stack": "TECHNOLOGY COACHING",
+            "badge": "Technology for Rigorous, Relevant, and Engaging Learning I",
+            "url": "https://microcredentials.digitalpromise.org/explore/technology-for-rigorous-relevant-and-engaging-lear",
+            "student-work": "Yes",
+            "uid": "dp253",
+            "stack-id": "dp-stack57"
+        },
+        {
+            "stack": "TECHNOLOGY COACHING",
+            "badge": "Technology for Rigorous, Relevant, and Engaging Learning II",
+            "url": "https://microcredentials.digitalpromise.org/explore/technology-for-rigorous-relevant-and-engaging-le-2",
+            "student-work": "Yes",
+            "uid": "dp254",
+            "stack-id": "dp-stack57"
+        },
+        {
+            "stack": "TECHNOLOGY COACHING",
+            "badge": "Technology-Rich Professional Learning",
+            "url": "https://microcredentials.digitalpromise.org/explore/technology-rich-professional-learning",
+            "student-work": "No",
+            "uid": "dp255",
+            "stack-id": "dp-stack57"
+        },
+        {
+            "stack": "TECHNOLOGY COACHING",
+            "badge": "Using Technology for Differentiation",
+            "url": "https://microcredentials.digitalpromise.org/explore/using-technology-for-differentiation",
+            "student-work": "Yes",
+            "uid": "dp256",
+            "stack-id": "dp-stack57"
+        },
+        {
+            "stack": "TECHNOLOGY COACHING",
+            "badge": "Visionary Leadership for Technology",
+            "url": "https://microcredentials.digitalpromise.org/explore/visionary-leadership-for-technology",
+            "student-work": "No",
+            "uid": "dp257",
+            "stack-id": "dp-stack57"
+        },
+        {
+            "stack": "USING DATA TO INFORM SCHOOL-BASED DECISIONS",
+            "badge": "1. Understanding School-Based Data",
+            "url": "https://microcredentials.digitalpromise.org/explore/understanding-school-based-data",
+            "student-work": "No",
+            "uid": "dp258",
+            "stack-id": "dp-stack58"
+        },
+        {
+            "stack": "USING DATA TO INFORM SCHOOL-BASED DECISIONS",
+            "badge": "2. Goal Setting to Impact Student Success",
+            "url": "https://microcredentials.digitalpromise.org/explore/goal-setting-to-impact-student-success-2",
+            "student-work": "No",
+            "uid": "dp259",
+            "stack-id": "dp-stack58"
+        },
+        {
+            "stack": "USING DATA TO INFORM SCHOOL-BASED DECISIONS",
+            "badge": "3. Using Data to Inform Decisions",
+            "url": "https://microcredentials.digitalpromise.org/explore/using-data-to-inform-decisions",
+            "student-work": "Yes",
+            "uid": "dp260",
+            "stack-id": "dp-stack58"
+        },
+        {
+            "stack": "USING GOAL SETTING TO BUILD LEARNER AGENCY",
+            "badge": "1. Planning for Success: Helping Your Students Set Their Goals",
+            "url": "https://microcredentials.digitalpromise.org/explore/1-planning-for-success-helping-your-students-set-t",
+            "student-work": "Yes",
+            "uid": "dp261",
+            "stack-id": "dp-stack59"
+        },
+        {
+            "stack": "USING GOAL SETTING TO BUILD LEARNER AGENCY",
+            "badge": "2. Monitoring Progress: Helping Your Students Track Their Goals",
+            "url": "https://microcredentials.digitalpromise.org/explore/2-monitoring-progress-helping-your-students-track",
+            "student-work": "Yes",
+            "uid": "dp262",
+            "stack-id": "dp-stack59"
+        }
+    ],
+    "nea-stacks": [
+        {
+            "stack": "AI IN EDUCATION",
+            "stack-id": "nea-stack1"
+        },
+        {
+            "stack": "ARTS INTEGRATION",
+            "stack-id": "nea-stack2"
+        },
+        {
+            "stack": "ASSESSMENT LITERACY",
+            "stack-id": "nea-stack3"
+        },
+        {
+            "stack": "BULLY FREE SCHOOLS",
+            "stack-id": "nea-stack4"
+        },
+        {
+            "stack": "CLASSROOM MANAGEMENT",
+            "stack-id": "nea-stack5"
+        },
+        {
+            "stack": "CLASSROOM PRACTICE (IN-TASC): UNDERSTANDING CONTENT",
+            "stack-id": "nea-stack6"
+        },
+        {
+            "stack": "CLASSROOM PRACTICE (INTASC): INSTRUCTIONAL PRACTICE",
+            "stack-id": "nea-stack7"
+        },
+        {
+            "stack": "CLASSROOM PRACTICE (INTASC): PROFESSIONAL RESPONSIBILITY",
+            "stack-id": "nea-stack8"
+        },
+        {
+            "stack": "CO-TEACHING",
+            "stack-id": "nea-stack9"
+        },
+        {
+            "stack": "COOPERATING TEACHER",
+            "stack-id": "nea-stack10"
+        },
+        {
+            "stack": "DIVERSITY, EQUITY, AND CULTURAL COMPETENCE (DECC)",
+            "stack-id": "nea-stack11"
+        },
+        {
+            "stack": "EDUCATOR ETHICS",
+            "stack-id": "nea-stack12"
+        },
+        {
+            "stack": "EXCEPTIONAL LEARNER",
+            "stack-id": "nea-stack13"
+        },
+        {
+            "stack": "FIVE CORE PROPOSITIONS (NBCT)",
+            "stack-id": "nea-stack14"
+        },
+        {
+            "stack": "MATH PRACTICES",
+            "stack-id": "nea-stack15"
+        },
+        {
+            "stack": "MULTILINGUAL LEARNERS",
+            "stack-id": "nea-stack16"
+        },
+        {
+            "stack": "RESTORATIVE PRACTICES",
+            "stack-id": "nea-stack17"
+        },
+        {
+            "stack": "TECHNOLOGY INTEGRATION",
+            "stack-id": "nea-stack18"
+        },
+        {
+            "stack": "TRAUMA-INFORMED PEDAGOGY",
+            "stack-id": "nea-stack19"
+        }
+    ],
+    "nea-badges": [
+        {
+            "stack": "AI IN EDUCATION",
+            "badge": "AI and Truth: Seeing is not Always Believing",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AI1&site=nea&key=_",
+            "student-work": "No",
+            "uid": "nea1",
+            "stack-id": "nea-stack1"
+        },
+        {
+            "stack": "AI IN EDUCATION",
+            "badge": "AI Perspectives - Understanding Algorithmic Bias and Echo Chambers",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AI1&site=nea&key=_",
+            "student-work": "Yes",
+            "uid": "nea2",
+            "stack-id": "nea-stack1"
+        },
+        {
+            "stack": "AI IN EDUCATION",
+            "badge": "AI System Ethics: Values and Use",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AI1&site=nea&key=_",
+            "student-work": "Yes",
+            "uid": "nea3",
+            "stack-id": "nea-stack1"
+        },
+        {
+            "stack": "AI IN EDUCATION",
+            "badge": "AI: Another and Another and Another Iteration",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AI1&site=nea&key=_",
+            "student-work": "Yes",
+            "uid": "nea4",
+            "stack-id": "nea-stack1"
+        },
+        {
+            "stack": "AI IN EDUCATION",
+            "badge": "Collaborate with AI to Refine and Reflect",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AI1&site=nea&key=_",
+            "student-work": "Yes",
+            "uid": "nea5",
+            "stack-id": "nea-stack1"
+        },
+        {
+            "stack": "AI IN EDUCATION",
+            "badge": "Exploring New Perspectives and Approaches with AI",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AI1&site=nea&key=_",
+            "student-work": "No",
+            "uid": "nea6",
+            "stack-id": "nea-stack1"
+        },
+        {
+            "stack": "AI IN EDUCATION",
+            "badge": "Judging AI Outputs - A Framework for Educators",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AI1&site=nea&key=_",
+            "student-work": "Yes",
+            "uid": "nea7",
+            "stack-id": "nea-stack1"
+        },
+        {
+            "stack": "AI IN EDUCATION",
+            "badge": "Recognize AI's Role and Influence in Different Contexts",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AI1&site=nea&key=_",
+            "student-work": "No",
+            "uid": "nea8",
+            "stack-id": "nea-stack1"
+        },
+        {
+            "stack": "AI IN EDUCATION",
+            "badge": "Reflecting on \"Hour of AI\": From Learning to Application",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AI1&site=nea&key=_",
+            "student-work": "No",
+            "uid": "nea9",
+            "stack-id": "nea-stack1"
+        },
+        {
+            "stack": "AI IN EDUCATION",
+            "badge": "Understanding how AI systems perform tasks, but are not human",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AI1&site=nea&key=_",
+            "student-work": "No",
+            "uid": "nea10",
+            "stack-id": "nea-stack1"
+        },
+        {
+            "stack": "AI IN EDUCATION",
+            "badge": "What Powers AI? Exploring Its Environmental and Equity Impacts",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AI1&site=nea&key=_",
+            "student-work": "No",
+            "uid": "nea11",
+            "stack-id": "nea-stack1"
+        },
+        {
+            "stack": "AI IN EDUCATION",
+            "badge": "When Technology Isn't Neutral: Understanding AI and Bias",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AI1&site=nea&key=_",
+            "student-work": "Yes",
+            "uid": "nea12",
+            "stack-id": "nea-stack1"
+        },
+        {
+            "stack": "AI IN EDUCATION",
+            "badge": "Who Owns the Work? AI and Attribution",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AI1&site=nea&key=_",
+            "student-work": "No",
+            "uid": "nea13",
+            "stack-id": "nea-stack1"
+        },
+        {
+            "stack": "ARTS INTEGRATION",
+            "badge": "Arts Integration in Literacy",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AI&site=nea",
+            "student-work": "Yes",
+            "uid": "nea14",
+            "stack-id": "nea-stack2"
+        },
+        {
+            "stack": "ARTS INTEGRATION",
+            "badge": "Arts Integration in Mathematics",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AI&site=nea",
+            "student-work": "Yes",
+            "uid": "nea15",
+            "stack-id": "nea-stack2"
+        },
+        {
+            "stack": "ARTS INTEGRATION",
+            "badge": "Arts Integration in Science",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AI&site=nea",
+            "student-work": "Yes",
+            "uid": "nea16",
+            "stack-id": "nea-stack2"
+        },
+        {
+            "stack": "ARTS INTEGRATION",
+            "badge": "Arts Integration in Social Studies",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AI&site=nea",
+            "student-work": "Yes",
+            "uid": "nea17",
+            "stack-id": "nea-stack2"
+        },
+        {
+            "stack": "ARTS INTEGRATION",
+            "badge": "Classroom Management for Creative Learning",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AI&site=nea",
+            "student-work": "Yes",
+            "uid": "nea18",
+            "stack-id": "nea-stack2"
+        },
+        {
+            "stack": "ARTS INTEGRATION",
+            "badge": "Culturally Responsive Arts Instruction",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AI&site=nea",
+            "student-work": "Yes",
+            "uid": "nea19",
+            "stack-id": "nea-stack2"
+        },
+        {
+            "stack": "ARTS INTEGRATION",
+            "badge": "Formative & Summative Assessment using Arts Integration",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AI&site=nea",
+            "student-work": "Yes",
+            "uid": "nea20",
+            "stack-id": "nea-stack2"
+        },
+        {
+            "stack": "ARTS INTEGRATION",
+            "badge": "Partnerships and Community Engagement to Integrate Art",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AI&site=nea",
+            "student-work": "Yes",
+            "uid": "nea21",
+            "stack-id": "nea-stack2"
+        },
+        {
+            "stack": "ASSESSMENT LITERACY",
+            "badge": "Classroom Embedded Performance Assessment",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AL&site=nea",
+            "student-work": "Yes",
+            "uid": "nea22",
+            "stack-id": "nea-stack3"
+        },
+        {
+            "stack": "ASSESSMENT LITERACY",
+            "badge": "Descriptive Feedback for Student Learning",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AL&site=nea",
+            "student-work": "Yes",
+            "uid": "nea23",
+            "stack-id": "nea-stack3"
+        },
+        {
+            "stack": "ASSESSMENT LITERACY",
+            "badge": "Eliciting Accurate Evidence of Student Learning",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AL&site=nea",
+            "student-work": "No",
+            "uid": "nea24",
+            "stack-id": "nea-stack3"
+        },
+        {
+            "stack": "ASSESSMENT LITERACY",
+            "badge": "Formative Assessment in the Teaching and Learning Cycle",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AL&site=nea",
+            "student-work": "Yes",
+            "uid": "nea25",
+            "stack-id": "nea-stack3"
+        },
+        {
+            "stack": "ASSESSMENT LITERACY",
+            "badge": "Foundational Principles of Quality Assessment",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AL&site=nea",
+            "student-work": "No",
+            "uid": "nea26",
+            "stack-id": "nea-stack3"
+        },
+        {
+            "stack": "ASSESSMENT LITERACY",
+            "badge": "Learning Targets to Establish Success Criteria and Engage Students",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=AL&site=nea",
+            "student-work": "Yes",
+            "uid": "nea27",
+            "stack-id": "nea-stack3"
+        },
+        {
+            "stack": "BULLY FREE SCHOOLS",
+            "badge": "Creating Bully-Free Environments within Structured Settings",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=BF&site=nea",
+            "student-work": "Yes",
+            "uid": "nea28",
+            "stack-id": "nea-stack4"
+        },
+        {
+            "stack": "BULLY FREE SCHOOLS",
+            "badge": "Cyberbullying/Cyber Safety",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=BF&site=nea",
+            "student-work": "Yes",
+            "uid": "nea29",
+            "stack-id": "nea-stack4"
+        },
+        {
+            "stack": "BULLY FREE SCHOOLS",
+            "badge": "Education Support Professionals: First Responders",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=BF&site=nea",
+            "student-work": "Yes",
+            "uid": "nea30",
+            "stack-id": "nea-stack4"
+        },
+        {
+            "stack": "BULLY FREE SCHOOLS",
+            "badge": "Empowering Students to Find Their Voices",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=BF&site=nea",
+            "student-work": "Yes",
+            "uid": "nea31",
+            "stack-id": "nea-stack4"
+        },
+        {
+            "stack": "BULLY FREE SCHOOLS",
+            "badge": "Federal, State and Local Policy Related to Bully",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=BF&site=nea",
+            "student-work": "No",
+            "uid": "nea32",
+            "stack-id": "nea-stack4"
+        },
+        {
+            "stack": "BULLY FREE SCHOOLS",
+            "badge": "Intervention Strategies for Educators",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=BF&site=nea",
+            "student-work": "Yes",
+            "uid": "nea33",
+            "stack-id": "nea-stack4"
+        },
+        {
+            "stack": "BULLY FREE SCHOOLS",
+            "badge": "School Connectedness",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=BF&site=nea",
+            "student-work": "Yes",
+            "uid": "nea34",
+            "stack-id": "nea-stack4"
+        },
+        {
+            "stack": "CLASSROOM MANAGEMENT",
+            "badge": "Addressing Challenging Behaviors",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=CM&site=nea",
+            "student-work": "No",
+            "uid": "nea35",
+            "stack-id": "nea-stack5"
+        },
+        {
+            "stack": "CLASSROOM MANAGEMENT",
+            "badge": "Aspects of an Engaged Classroom",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=CM&site=nea",
+            "student-work": "Yes",
+            "uid": "nea36",
+            "stack-id": "nea-stack5"
+        },
+        {
+            "stack": "CLASSROOM MANAGEMENT",
+            "badge": "Classroom Expectations and Routines",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=CM&site=nea",
+            "student-work": "Yes",
+            "uid": "nea37",
+            "stack-id": "nea-stack5"
+        },
+        {
+            "stack": "CLASSROOM MANAGEMENT",
+            "badge": "Creating a Classroom Community",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=CM&site=nea",
+            "student-work": "Yes",
+            "uid": "nea38",
+            "stack-id": "nea-stack5"
+        },
+        {
+            "stack": "CLASSROOM MANAGEMENT",
+            "badge": "Organizing the Physical Layout of the Classroom",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=CM&site=nea",
+            "student-work": "No",
+            "uid": "nea39",
+            "stack-id": "nea-stack5"
+        },
+        {
+            "stack": "CLASSROOM MANAGEMENT",
+            "badge": "Trauma-Informed Pedagogy",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=CM&site=nea",
+            "student-work": "No",
+            "uid": "nea40",
+            "stack-id": "nea-stack5"
+        },
+        {
+            "stack": "CLASSROOM PRACTICE (IN-TASC): UNDERSTANDING CONTENT",
+            "badge": "Collaboration Between Colleagues",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=InTasc_U&site=nea",
+            "student-work": "No",
+            "uid": "nea41",
+            "stack-id": "nea-stack6"
+        },
+        {
+            "stack": "CLASSROOM PRACTICE (IN-TASC): UNDERSTANDING CONTENT",
+            "badge": "Evaluating Digital Sources",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=InTasc_U&site=nea",
+            "student-work": "Yes",
+            "uid": "nea42",
+            "stack-id": "nea-stack6"
+        },
+        {
+            "stack": "CLASSROOM PRACTICE (IN-TASC): UNDERSTANDING CONTENT",
+            "badge": "Interdisciplinary Themes",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=InTasc_U&site=nea",
+            "student-work": "Yes",
+            "uid": "nea43",
+            "stack-id": "nea-stack6"
+        },
+        {
+            "stack": "CLASSROOM PRACTICE (IN-TASC): UNDERSTANDING CONTENT",
+            "badge": "Promote Ownership of Learning",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=InTasc_U&site=nea",
+            "student-work": "Yes",
+            "uid": "nea44",
+            "stack-id": "nea-stack6"
+        },
+        {
+            "stack": "CLASSROOM PRACTICE (IN-TASC): UNDERSTANDING CONTENT",
+            "badge": "Teaching Global Competence",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=InTasc_U&site=nea",
+            "student-work": "Yes",
+            "uid": "nea45",
+            "stack-id": "nea-stack6"
+        },
+        {
+            "stack": "CLASSROOM PRACTICE (IN-TASC): UNDERSTANDING CONTENT",
+            "badge": "Utilizing Practice Activities with Content Areas",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=InTasc_U&site=nea",
+            "student-work": "Yes",
+            "uid": "nea46",
+            "stack-id": "nea-stack6"
+        },
+        {
+            "stack": "CLASSROOM PRACTICE (INTASC): INSTRUCTIONAL PRACTICE",
+            "badge": "Cooperative Learning",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=InTasc_I&site=nea",
+            "student-work": "Yes",
+            "uid": "nea47",
+            "stack-id": "nea-stack7"
+        },
+        {
+            "stack": "CLASSROOM PRACTICE (INTASC): INSTRUCTIONAL PRACTICE",
+            "badge": "Engaging Classroom Discourse",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=InTasc_I&site=nea",
+            "student-work": "Yes",
+            "uid": "nea48",
+            "stack-id": "nea-stack7"
+        },
+        {
+            "stack": "CLASSROOM PRACTICE (INTASC): INSTRUCTIONAL PRACTICE",
+            "badge": "Setting Objectives and Providing Feedback",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=InTasc_I&site=nea",
+            "student-work": "Yes",
+            "uid": "nea49",
+            "stack-id": "nea-stack7"
+        },
+        {
+            "stack": "CLASSROOM PRACTICE (INTASC): INSTRUCTIONAL PRACTICE",
+            "badge": "Teaching Note-Taking and Summarizing Skills",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=InTasc_I&site=nea",
+            "student-work": "Yes",
+            "uid": "nea50",
+            "stack-id": "nea-stack7"
+        },
+        {
+            "stack": "CLASSROOM PRACTICE (INTASC): INSTRUCTIONAL PRACTICE",
+            "badge": "Using and Inquiry Based Learning Cycle",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=InTasc_I&site=nea",
+            "student-work": "Yes",
+            "uid": "nea51",
+            "stack-id": "nea-stack7"
+        },
+        {
+            "stack": "CLASSROOM PRACTICE (INTASC): INSTRUCTIONAL PRACTICE",
+            "badge": "Using Student Evaluations to Improve Instruction and Student Learning",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=InTasc_I&site=nea",
+            "student-work": "Yes",
+            "uid": "nea52",
+            "stack-id": "nea-stack7"
+        },
+        {
+            "stack": "CLASSROOM PRACTICE (INTASC): PROFESSIONAL RESPONSIBILITY",
+            "badge": "Communicating with Stakeholders",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=InTasc_P&site=nea",
+            "student-work": "Yes",
+            "uid": "nea53",
+            "stack-id": "nea-stack8"
+        },
+        {
+            "stack": "CLASSROOM PRACTICE (INTASC): PROFESSIONAL RESPONSIBILITY",
+            "badge": "Teaching the Teacher- The Importance of Continuous Learning",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=InTasc_P&site=nea",
+            "student-work": "No",
+            "uid": "nea54",
+            "stack-id": "nea-stack8"
+        },
+        {
+            "stack": "CLASSROOM PRACTICE (INTASC): PROFESSIONAL RESPONSIBILITY",
+            "badge": "Reflective Practice to Improve Personal Effectiveness in the Classroom",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=InTasc_P&site=nea",
+            "student-work": "No",
+            "uid": "nea55",
+            "stack-id": "nea-stack8"
+        },
+        {
+            "stack": "CLASSROOM PRACTICE (INTASC): PROFESSIONAL RESPONSIBILITY",
+            "badge": "Technology Integration 101",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=InTasc_P&site=nea",
+            "student-work": "Yes",
+            "uid": "nea56",
+            "stack-id": "nea-stack8"
+        },
+        {
+            "stack": "CO-TEACHING",
+            "badge": "Foundations of Co-Teaching",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=COT&site=nea",
+            "student-work": "No",
+            "uid": "nea57",
+            "stack-id": "nea-stack9"
+        },
+        {
+            "stack": "CO-TEACHING",
+            "badge": "Co-Planning",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=COT&site=nea",
+            "student-work": "No",
+            "uid": "nea58",
+            "stack-id": "nea-stack9"
+        },
+        {
+            "stack": "CO-TEACHING",
+            "badge": "Co-Instructing",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=COT&site=nea",
+            "student-work": "Yes",
+            "uid": "nea59",
+            "stack-id": "nea-stack9"
+        },
+        {
+            "stack": "CO-TEACHING",
+            "badge": "Co-Assessing",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=COT&site=nea",
+            "student-work": "No",
+            "uid": "nea60",
+            "stack-id": "nea-stack9"
+        },
+        {
+            "stack": "COOPERATING TEACHER",
+            "badge": "Andragogy Adult Learning",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=CT&site=nea",
+            "student-work": "No",
+            "uid": "nea61",
+            "stack-id": "nea-stack10"
+        },
+        {
+            "stack": "COOPERATING TEACHER",
+            "badge": "Equity Literacy for Cooperating Teachers",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=CT&site=nea",
+            "student-work": "Yes",
+            "uid": "nea62",
+            "stack-id": "nea-stack10"
+        },
+        {
+            "stack": "COOPERATING TEACHER",
+            "badge": "Listening and Non-Verbal Communication",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=CT&site=nea",
+            "student-work": "No",
+            "uid": "nea63",
+            "stack-id": "nea-stack10"
+        },
+        {
+            "stack": "COOPERATING TEACHER",
+            "badge": "Managing Difficult Conversations",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=CT&site=nea",
+            "student-work": "No",
+            "uid": "nea64",
+            "stack-id": "nea-stack10"
+        },
+        {
+            "stack": "COOPERATING TEACHER",
+            "badge": "Positive Professional Relationships",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=CT&site=nea",
+            "student-work": "No",
+            "uid": "nea65",
+            "stack-id": "nea-stack10"
+        },
+        {
+            "stack": "COOPERATING TEACHER",
+            "badge": "Post-Observation Feedback",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=CT&site=nea",
+            "student-work": "Yes",
+            "uid": "nea66",
+            "stack-id": "nea-stack10"
+        },
+        {
+            "stack": "COOPERATING TEACHER",
+            "badge": "Teaching About Teaching",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=CT&site=nea",
+            "student-work": "Yes",
+            "uid": "nea67",
+            "stack-id": "nea-stack10"
+        },
+        {
+            "stack": "DIVERSITY, EQUITY, AND CULTURAL COMPETENCE (DECC)",
+            "badge": "Exploring and Unpacking Bias",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=DEC&site=nea",
+            "student-work": "No",
+            "uid": "nea68",
+            "stack-id": "nea-stack11"
+        },
+        {
+            "stack": "DIVERSITY, EQUITY, AND CULTURAL COMPETENCE (DECC)",
+            "badge": "4. Diversity, Equity and Cultural Competence in Classroom Instruction",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=DEC&site=nea",
+            "student-work": "No",
+            "uid": "nea69",
+            "stack-id": "nea-stack11"
+        },
+        {
+            "stack": "DIVERSITY, EQUITY, AND CULTURAL COMPETENCE (DECC)",
+            "badge": "6. Asset-Based, Student-Centered Learning Environments",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=DEC&site=nea",
+            "student-work": "No",
+            "uid": "nea70",
+            "stack-id": "nea-stack11"
+        },
+        {
+            "stack": "EDUCATOR ETHICS",
+            "badge": "2. Educator Ethics and the Law",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=ETH&site=nea",
+            "student-work": "No",
+            "uid": "nea71",
+            "stack-id": "nea-stack12"
+        },
+        {
+            "stack": "EDUCATOR ETHICS",
+            "badge": "4. Educator Responsibility for Professional Competence",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=ETH&site=nea",
+            "student-work": "No",
+            "uid": "nea72",
+            "stack-id": "nea-stack12"
+        },
+        {
+            "stack": "EDUCATOR ETHICS",
+            "badge": "5. Educator Responsibility to Students",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=ETH&site=nea",
+            "student-work": "No",
+            "uid": "nea73",
+            "stack-id": "nea-stack12"
+        },
+        {
+            "stack": "EDUCATOR ETHICS",
+            "badge": "3. Educator Responsibility to the Profession",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=ETH&site=nea",
+            "student-work": "No",
+            "uid": "nea74",
+            "stack-id": "nea-stack12"
+        },
+        {
+            "stack": "EDUCATOR ETHICS",
+            "badge": "6. Educator Responsibility to the School Community",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=ETH&site=nea",
+            "student-work": "No",
+            "uid": "nea75",
+            "stack-id": "nea-stack12"
+        },
+        {
+            "stack": "EDUCATOR ETHICS",
+            "badge": "7. Educator Responsible and Ethical Use of Technology",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=ETH&site=nea",
+            "student-work": "No",
+            "uid": "nea76",
+            "stack-id": "nea-stack12"
+        },
+        {
+            "stack": "EDUCATOR ETHICS",
+            "badge": "8. Setting and Maintaining Ethical Boundaries",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=ETH&site=nea",
+            "student-work": "No",
+            "uid": "nea77",
+            "stack-id": "nea-stack12"
+        },
+        {
+            "stack": "EDUCATOR ETHICS",
+            "badge": "1. Understanding Educator Ethics",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=ETH&site=nea",
+            "student-work": "No",
+            "uid": "nea78",
+            "stack-id": "nea-stack12"
+        },
+        {
+            "stack": "EXCEPTIONAL LEARNER",
+            "badge": "IEP Implementation: Communication and Collaboration",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=EL&site=nea",
+            "student-work": "Yes",
+            "uid": "nea79",
+            "stack-id": "nea-stack13"
+        },
+        {
+            "stack": "EXCEPTIONAL LEARNER",
+            "badge": "Understanding the IEP Process",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=EL&site=nea",
+            "student-work": "Yes",
+            "uid": "nea80",
+            "stack-id": "nea-stack13"
+        },
+        {
+            "stack": "EXCEPTIONAL LEARNER",
+            "badge": "Functional Behavior Assessment and Intervention Plans",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=EL&site=nea",
+            "student-work": "Yes",
+            "uid": "nea81",
+            "stack-id": "nea-stack13"
+        },
+        {
+            "stack": "EXCEPTIONAL LEARNER",
+            "badge": "IDEA: Determining Eligibility",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=EL&site=nea",
+            "student-work": "No",
+            "uid": "nea82",
+            "stack-id": "nea-stack13"
+        },
+        {
+            "stack": "EXCEPTIONAL LEARNER",
+            "badge": "Working with Students with Autism Spectrum Disorder",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=EL&site=nea",
+            "student-work": "Yes",
+            "uid": "nea83",
+            "stack-id": "nea-stack13"
+        },
+        {
+            "stack": "EXCEPTIONAL LEARNER",
+            "badge": "Introduction to Universal Design and Learning",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=EL&site=nea",
+            "student-work": "No",
+            "uid": "nea84",
+            "stack-id": "nea-stack13"
+        },
+        {
+            "stack": "FIVE CORE PROPOSITIONS (NBCT)",
+            "badge": "Know Your Students",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=NBCT&site=nea",
+            "student-work": "Yes",
+            "uid": "nea85",
+            "stack-id": "nea-stack14"
+        },
+        {
+            "stack": "FIVE CORE PROPOSITIONS (NBCT)",
+            "badge": "Knowing Your Content & How to Teach It to Students",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=NBCT&site=nea",
+            "student-work": "Yes",
+            "uid": "nea86",
+            "stack-id": "nea-stack14"
+        },
+        {
+            "stack": "FIVE CORE PROPOSITIONS (NBCT)",
+            "badge": "Managing & Monitoring Student Learning",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=NBCT&site=nea",
+            "student-work": "Yes",
+            "uid": "nea87",
+            "stack-id": "nea-stack14"
+        },
+        {
+            "stack": "FIVE CORE PROPOSITIONS (NBCT)",
+            "badge": "Teachers are Members of Learning Communities",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=NBCT&site=nea",
+            "student-work": "Yes",
+            "uid": "nea88",
+            "stack-id": "nea-stack14"
+        },
+        {
+            "stack": "FIVE CORE PROPOSITIONS (NBCT)",
+            "badge": "Thinking Systematically About Your Practice and Learning From Experience",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=NBCT&site=nea",
+            "student-work": "Yes",
+            "uid": "nea89",
+            "stack-id": "nea-stack14"
+        },
+        {
+            "stack": "MATH PRACTICES",
+            "badge": "1 Make Sense of Mathematical Problems and Persevere in Solving Them",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=MATH&site=nea",
+            "student-work": "Yes",
+            "uid": "nea90",
+            "stack-id": "nea-stack15"
+        },
+        {
+            "stack": "MATH PRACTICES",
+            "badge": "2 Reason Abstractly and Quantitatively in Mathematics",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=MATH&site=nea",
+            "student-work": "Yes",
+            "uid": "nea91",
+            "stack-id": "nea-stack15"
+        },
+        {
+            "stack": "MATH PRACTICES",
+            "badge": "3 Construct Viable Arguments and Critique the Reasoning of Others",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=MATH&site=nea",
+            "student-work": "Yes",
+            "uid": "nea92",
+            "stack-id": "nea-stack15"
+        },
+        {
+            "stack": "MATH PRACTICES",
+            "badge": "4 Model with Mathematics",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=MATH&site=nea",
+            "student-work": "Yes",
+            "uid": "nea93",
+            "stack-id": "nea-stack15"
+        },
+        {
+            "stack": "MATH PRACTICES",
+            "badge": "5 Using Appropriate Mathematical Tools Strategically",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=MATH&site=nea",
+            "student-work": "Yes",
+            "uid": "nea94",
+            "stack-id": "nea-stack15"
+        },
+        {
+            "stack": "MATH PRACTICES",
+            "badge": "6 Attend to Precision in Mathematics",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=MATH&site=nea",
+            "student-work": "Yes",
+            "uid": "nea95",
+            "stack-id": "nea-stack15"
+        },
+        {
+            "stack": "MATH PRACTICES",
+            "badge": "7 Look for and Make Sense of Mathematical Structure",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=MATH&site=nea",
+            "student-work": "Yes",
+            "uid": "nea96",
+            "stack-id": "nea-stack15"
+        },
+        {
+            "stack": "MATH PRACTICES",
+            "badge": "8 Look for and Express Regularity in Repeated Reasoning",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=MATH&site=nea",
+            "student-work": "Yes",
+            "uid": "nea97",
+            "stack-id": "nea-stack15"
+        },
+        {
+            "stack": "MULTILINGUAL LEARNERS",
+            "badge": "1 Multilingual Learners 101",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=ML&site=nea",
+            "student-work": "No",
+            "uid": "nea98",
+            "stack-id": "nea-stack16"
+        },
+        {
+            "stack": "MULTILINGUAL LEARNERS",
+            "badge": "2 Culturally Relevant Pedegogy",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=ML&site=nea",
+            "student-work": "No",
+            "uid": "nea99",
+            "stack-id": "nea-stack16"
+        },
+        {
+            "stack": "MULTILINGUAL LEARNERS",
+            "badge": "3 Advocating for Multilingual Learners",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=ML&site=nea",
+            "student-work": "No",
+            "uid": "nea100",
+            "stack-id": "nea-stack16"
+        },
+        {
+            "stack": "MULTILINGUAL LEARNERS",
+            "badge": "4 Understanding Second Language Acquisition",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=ML&site=nea",
+            "student-work": "No",
+            "uid": "nea101",
+            "stack-id": "nea-stack16"
+        },
+        {
+            "stack": "MULTILINGUAL LEARNERS",
+            "badge": "5 Family and Caregiver Engagement and Partnership",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=ML&site=nea",
+            "student-work": "Yes",
+            "uid": "nea102",
+            "stack-id": "nea-stack16"
+        },
+        {
+            "stack": "MULTILINGUAL LEARNERS",
+            "badge": "6 Multilingual Learners: Assessments",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=ML&site=nea",
+            "student-work": "No",
+            "uid": "nea103",
+            "stack-id": "nea-stack16"
+        },
+        {
+            "stack": "MULTILINGUAL LEARNERS",
+            "badge": "7 Multilingual Learners and Standards-Based Instruction",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=ML&site=nea",
+            "student-work": "Yes",
+            "uid": "nea104",
+            "stack-id": "nea-stack16"
+        },
+        {
+            "stack": "MULTILINGUAL LEARNERS",
+            "badge": "Building a Sense of Belonging and Community for Newcomer Students",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=ML&site=nea",
+            "student-work": "No",
+            "uid": "nea105",
+            "stack-id": "nea-stack16"
+        },
+        {
+            "stack": "MULTILINGUAL LEARNERS",
+            "badge": "Cultural Classroom Adjustments and Trauma Awareness for Newcomer Students",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=ML&site=nea",
+            "student-work": "Yes",
+            "uid": "nea106",
+            "stack-id": "nea-stack16"
+        },
+        {
+            "stack": "RESTORATIVE PRACTICES",
+            "badge": "1. Exploring Restorative Practices",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=RP&site=nea",
+            "student-work": "No",
+            "uid": "nea107",
+            "stack-id": "nea-stack17"
+        },
+        {
+            "stack": "RESTORATIVE PRACTICES",
+            "badge": "2. Building A Positive Classroom Community with Affective Language",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=RP&site=nea",
+            "student-work": "Yes",
+            "uid": "nea108",
+            "stack-id": "nea-stack17"
+        },
+        {
+            "stack": "RESTORATIVE PRACTICES",
+            "badge": "3. Restorative Circles: Building Relationships in the Classroom",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=RP&site=nea",
+            "student-work": "Yes",
+            "uid": "nea109",
+            "stack-id": "nea-stack17"
+        },
+        {
+            "stack": "RESTORATIVE PRACTICES",
+            "badge": "4. Restorative Conferencing",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=RP&site=nea",
+            "student-work": "Yes",
+            "uid": "nea110",
+            "stack-id": "nea-stack17"
+        },
+        {
+            "stack": "RESTORATIVE PRACTICES",
+            "badge": "5. Implementing Restorative Practices",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=RP&site=nea",
+            "student-work": "Yes",
+            "uid": "nea111",
+            "stack-id": "nea-stack17"
+        },
+        {
+            "stack": "TECHNOLOGY INTEGRATION",
+            "badge": "Technology Integration: Analyst",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=TI&site=nea",
+            "student-work": "Yes",
+            "uid": "nea112",
+            "stack-id": "nea-stack18"
+        },
+        {
+            "stack": "TECHNOLOGY INTEGRATION",
+            "badge": "Technology Integration: Citizen",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=TI&site=nea",
+            "student-work": "No",
+            "uid": "nea113",
+            "stack-id": "nea-stack18"
+        },
+        {
+            "stack": "TECHNOLOGY INTEGRATION",
+            "badge": "Technology Integration: Collaborator",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=TI&site=nea",
+            "student-work": "No",
+            "uid": "nea114",
+            "stack-id": "nea-stack18"
+        },
+        {
+            "stack": "TECHNOLOGY INTEGRATION",
+            "badge": "Technology Integration: Designer",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=TI&site=nea",
+            "student-work": "Yes",
+            "uid": "nea115",
+            "stack-id": "nea-stack18"
+        },
+        {
+            "stack": "TECHNOLOGY INTEGRATION",
+            "badge": "Technology Integration: Facilitator",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=TI&site=nea",
+            "student-work": "Yes",
+            "uid": "nea116",
+            "stack-id": "nea-stack18"
+        },
+        {
+            "stack": "TECHNOLOGY INTEGRATION",
+            "badge": "Technology Integration: Leader",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=TI&site=nea",
+            "student-work": "No",
+            "uid": "nea117",
+            "stack-id": "nea-stack18"
+        },
+        {
+            "stack": "TECHNOLOGY INTEGRATION",
+            "badge": "Technology Integration: Learner",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=TI&site=nea",
+            "student-work": "No",
+            "uid": "nea118",
+            "stack-id": "nea-stack18"
+        },
+        {
+            "stack": "TRAUMA-INFORMED PEDAGOGY",
+            "badge": "1. Creating a Healing Centered Learning Environment",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=TRA&site=nea",
+            "student-work": "No",
+            "uid": "nea119",
+            "stack-id": "nea-stack19"
+        },
+        {
+            "stack": "TRAUMA-INFORMED PEDAGOGY",
+            "badge": "2. Trauma Informed Support for Students",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=TRA&site=nea",
+            "student-work": "Yes",
+            "uid": "nea120",
+            "stack-id": "nea-stack19"
+        },
+        {
+            "stack": "TRAUMA-INFORMED PEDAGOGY",
+            "badge": "3. Developing a Healing-Centered Self Care Practice",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=TRA&site=nea",
+            "student-work": "No",
+            "uid": "nea121",
+            "stack-id": "nea-stack19"
+        },
+        {
+            "stack": "TRAUMA-INFORMED PEDAGOGY",
+            "badge": "4. Race Based Trauma",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=TRA&site=nea",
+            "student-work": "No",
+            "uid": "nea122",
+            "stack-id": "nea-stack19"
+        },
+        {
+            "stack": "TRAUMA-INFORMED PEDAGOGY",
+            "badge": "5. Using a Healing-Centered Approach to Support Refugee Students",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=TRA&site=nea",
+            "student-work": "No",
+            "uid": "nea123",
+            "stack-id": "nea-stack19"
+        },
+        {
+            "stack": "TRAUMA-INFORMED PEDAGOGY",
+            "badge": "6. Poverty Based Trauma",
+            "url": "https://nea.certificationbank.com/NEA/Micro-credential-Stack-Details.aspx?stack=TRA&site=nea",
+            "student-work": "No",
+            "uid": "nea124",
+            "stack-id": "nea-stack19"
+        }
+    ]
+}

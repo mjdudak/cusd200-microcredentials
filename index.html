@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/purecss@3.0.0/build/pure-min.css"
+        integrity="sha384-X38yfunGUhNzHpBaEBsWLO+A0HDYOQi8ufWDkZ0k9e0eXz/tH3II7uKZ9msv++Ls" crossorigin="anonymous">
+    <title>CUSD200 Microcredentials</title>
+    <style>
+        .header {
+            text-align: center;
+            font-size: 3em;
+            padding-top: 0.25;
+            padding-bottom: 0.25;
+            background-color: #abb8c3;
+        }
+
+        .normal-letter-spacing {
+            letter-spacing: 0em;
+        }
+
+        .small-number-input {
+            max-width: 5em;
+        }
+        .stack-container {
+            display: grid;
+            grid-template-columns: repeat(4, [col-start] 1fr);
+            gap: 1em;
+        }
+        .title {
+            text-align: center;
+            font-size: 1.2em;
+        }
+        .badge {
+            margin: 0.25em;
+            padding: 1em;
+            background-color: #abb8c3;
+            grid-column: span 1;
+        }
+        .badge > a {
+            color: black;
+            text-decoration: none;
+        }
+        .overall-container {
+            display: grid;
+            grid-template-columns: 10% 10% 10% 10% 10% 10% 10% 10% 10% 10% 10%;
+            grid-gap: 2em;
+        }
+        .spacer-1-12 {
+            grid-column: 1 / span 1;    
+        }
+        .container-10-12 {
+            grid-column: 2 / span 7;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="header">CUSD200 Microcredentials</div>
+    <div class="overall-container">
+        <div class="spacer-1-12">
+        </div>
+        <div class="container-10-12">
+            <p>Note: This list is unofficial. Before you start a badge, check with the <a href="https://www.cusd200.org/o/cusd200/page/microcredentials" target="_blank">district website</a> to verify that it is on the approved list.</p>
+            <p>Click any badge below and it should open that microcredential in a new tab. You can also use the checkboxes below to filter NEA/Digital Promise and those that do not require student work (indicated with a &#127774;).</p>
+            <div><input type="checkbox" id="id_show-dp" name="show-dp" checked> Show Digital Promise </div>
+            <div><input type="checkbox" id="id_show-nea" name="show-nea" checked> Show NEA</div>
+            <div><input type="checkbox" id="id_show-no-student-work" name="show-no-student-work"> Show only badges that do not require student work</div>
+
+            <div class="dp-list" id="dp-list-container">
+                
+            </div>
+            <div class="nea-list" id="nea-list-container">
+
+            </div>
+        </div>
+    </div>
+    <template id="stack-template">
+        <div class="stack normal-letter-spacing">
+            <h2 class="title"></h2>
+            <div class="stack-container"></div>
+        </div>
+    </template>
+    <template id="badge-template">
+        <div class="badge">
+            <a href="" class="mc-link" target="_blank"></a>
+        </div>
+    </template>
+    <script src="index.js"></script>
+</body>
+
+</html>
