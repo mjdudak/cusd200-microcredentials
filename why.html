@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/purecss@3.0.0/build/pure-min.css"
+        integrity="sha384-X38yfunGUhNzHpBaEBsWLO+A0HDYOQi8ufWDkZ0k9e0eXz/tH3II7uKZ9msv++Ls" crossorigin="anonymous">
+    <title>CUSD200 Microcredentials</title>
+    <style>
+        .header {
+            text-align: center;
+            font-size: 3em;
+            padding-top: 0.25;
+            padding-bottom: 0.25;
+            background-color: #abb8c3;
+        }
+        .small-number-input {
+            max-width: 5em;
+        }
+        .overall-container {
+            display: grid;
+            grid-template-columns: 10% 10% 10% 10% 10% 10% 10% 10% 10% 10%;
+            /*grid-gap: 2em;*/
+        }
+        .spacer-1-10 {
+            grid-column: 1 / span 1;    
+        }
+        .container-10-12 {
+            grid-column: span 8;
+        }
+        .form-container {
+            display: grid;
+            grid-auto-columns: 10%;
+
+        }
+        .label {
+            grid-column: 2 / span 2;
+            padding-top: 0.5em;
+        }
+        .input {
+            grid-column: 4 / span 1;
+            padding-top: 0.5em;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="header" id="header">CUSD200 Microcredentials</div>
+    <div class="overall-container">
+        <div class="spacer-1-12">
+        </div>
+        <div class="container-10-12">
+            <h3>Why should you complete microcredentials?</h3>
+            <p>Use this calculator to estimate your lifetime earnings from MCs!</p>
+            <div class="form-container">
+                <div class="label"><label for="id_years-input">Number of years remaining in the district (including 2026-27):</label></div>
+                <div class="input"><input type="number" id="id_years-input" class="small-number-input" value="5"></div>
+                <div class="label"><label for="id_years-input">Number of microcredentials you will complete by October 2026:</label></div>
+                <div class="input"><input type="number" id="id_mcs-input" class="small-number-input" value="5"></div>
+                <div class="label"><label for="id_pct-input">Estimated average annual raise (after the current contract expires):</label></div>
+                <div class="input"><input type="number" id="id_pct-input" class="small-number-input" value="2">%</div>
+                <div class="label">Estimated Lifetime Earnings</div>
+                <div class="input" id="earnings-estimate"></div>
+            </div>
+            
+        </div>
+    </div>
+    <script>
+        const recalculate = function(e) {
+            const base = parseInt(document.getElementById("id_mcs-input").value) * 200;
+            const years = parseInt(document.getElementById("id_years-input").value);
+            const rate = parseFloat(document.getElementById("id_pct-input").value)/100;
+            let earnings = 0;
+            if (years <= 3) {
+                earnings = base*((1.035)**years - 1)/0.035;
+            } else {
+                const three_year_earnings = base*((1.035)**3 - 1)/0.035;
+                console.log("three year earnings:" ,three_year_earnings)
+                const three_year_base = base*((1.035)**2)*(1+rate);
+                console.log("three year base:" , three_year_base)
+                const after_three_years = three_year_base*((1+rate)**(years-3) - 1)/rate;
+                console.log("after three years:", after_three_years);
+                earnings = three_year_earnings + after_three_years;
+            }
+            document.getElementById("earnings-estimate").textContent = `\$ ${earnings.toFixed(2)}`;
+        }
+        const inputs = document.getElementsByTagName("input");
+        [...inputs].forEach((i) => {
+            i.addEventListener("input", recalculate);
+        });
+        recalculate(0);
+    </script>
+</body>
+
+</html>
