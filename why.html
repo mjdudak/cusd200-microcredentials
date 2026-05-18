@@ -4,8 +4,6 @@
 
 <head>
     <meta charset="utf-8">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/purecss@3.0.0/build/pure-min.css"
-        integrity="sha384-X38yfunGUhNzHpBaEBsWLO+A0HDYOQi8ufWDkZ0k9e0eXz/tH3II7uKZ9msv++Ls" crossorigin="anonymous">
     <title>CUSD200 Microcredentials</title>
     <style>
         .header {
@@ -14,6 +12,10 @@
             padding-top: 0.25;
             padding-bottom: 0.25;
             background-color: #abb8c3;
+        }
+        .header > a {
+            text-decoration: none;
+            color: black;
         }
         .small-number-input {
             max-width: 5em;
@@ -47,13 +49,13 @@
 </head>
 
 <body>
-    <div class="header" id="header">CUSD200 Microcredentials</div>
+    <div class="header" id="header"><a href="/">CUSD200 Microcredentials</a></div>
     <div class="overall-container">
         <div class="spacer-1-12">
         </div>
         <div class="container-10-12">
             <h3>Why should you complete microcredentials?</h3>
-            <p>Use this calculator to estimate your lifetime earnings from MCs!</p>
+            <p>Use this calculator to estimate your lifetime earnings from microcredentials!</p>
             <div class="form-container">
                 <div class="label"><label for="id_years-input">Number of years remaining in the district (including 2026-27):</label></div>
                 <div class="input"><input type="number" id="id_years-input" class="small-number-input" value="5"></div>
@@ -77,14 +79,11 @@
                 earnings = base*((1.035)**years - 1)/0.035;
             } else {
                 const three_year_earnings = base*((1.035)**3 - 1)/0.035;
-                console.log("three year earnings:" ,three_year_earnings)
                 const three_year_base = base*((1.035)**2)*(1+rate);
-                console.log("three year base:" , three_year_base)
                 const after_three_years = three_year_base*((1+rate)**(years-3) - 1)/rate;
-                console.log("after three years:", after_three_years);
                 earnings = three_year_earnings + after_three_years;
             }
-            document.getElementById("earnings-estimate").textContent = `\$ ${earnings.toFixed(2)}`;
+            document.getElementById("earnings-estimate").textContent = `\$ ${earnings.toLocaleString(undefined, { maximumFractionDigits: 2 })}`;
         }
         const inputs = document.getElementsByTagName("input");
         [...inputs].forEach((i) => {
