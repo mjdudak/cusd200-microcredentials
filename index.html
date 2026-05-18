@@ -44,29 +44,43 @@
         }
         .overall-container {
             display: grid;
-            grid-template-columns: 10% 10% 10% 10% 10% 10% 10% 10% 10% 10% 10%;
-            grid-gap: 2em;
+            grid-template-columns: 10% 10% 10% 10% 10% 10% 10% 10% 10% 10%;
+            /*grid-gap: 2em;*/
         }
-        .spacer-1-12 {
+        .spacer-1-10 {
             grid-column: 1 / span 1;    
         }
         .container-10-12 {
-            grid-column: 2 / span 7;
+            grid-column: span 8;
+        }
+        .options-container {
+            grid-column: span 1;
+            position: fixed;
+            right: 0;
+            top: 3.5em;
+            width: 10%
+        }
+        .return-to-top-link {
+            margin: 0px;
+            padding: 0;
+            position: fixed;
+            bottom: 0.15em;
+            right: 0;
         }
     </style>
 
 </head>
 
 <body>
-    <div class="header">CUSD200 Microcredentials</div>
+    <div class="header" id="header">CUSD200 Microcredentials</div>
     <div class="overall-container">
         <div class="spacer-1-12">
         </div>
         <div class="container-10-12">
             <p>Note: This list is unofficial. Before you start a badge, check with the <a href="https://www.cusd200.org/o/cusd200/page/microcredentials" target="_blank">district website</a> to verify that it is on the approved list.</p>
             <p>Click any badge below and it should open that microcredential in a new tab. You can also use the checkboxes below to filter NEA/Digital Promise and those that do not require student work (indicated with a &#127774;).</p>
-            <div><input type="checkbox" id="id_show-dp" name="show-dp" checked> <label for="id_show-dp">Show Digital Promise</label></div>
-            <div><input type="checkbox" id="id_show-nea" name="show-nea" checked> <label for="id_show-nea">Show NEA</label></div>
+            <div><input type="checkbox" id="id_show-dp" name="show-dp" checked> <label for="id_show-dp">Show Digital Promise</label> </div>
+            <div><input type="checkbox" id="id_show-nea" name="show-nea" checked> <label for="id_show-nea">Show NEA</label> <a href="#nea-stack1">(Jump to NEA)</a></div>
             <div><input type="checkbox" id="id_show-no-student-work" name="show-no-student-work"> <label for="id_show-no-student-work">Show only badges that do <b>not</b> require student work</label></div>
 
             <div class="dp-list" id="dp-list-container">
@@ -75,6 +89,9 @@
             <div class="nea-list" id="nea-list-container">
 
             </div>
+        </div>
+        <div class="options-container">
+            <a href="#header" class="return-to-top-link">(Jump to top)</a>
         </div>
     </div>
     <template id="stack-template">
